@@ -3,12 +3,30 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-11-28T10:01:50Z",
-    "report_count": 111,
-    "latest_report": "2026-11-28",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-28.html"
+    "generated_at_utc": "2026-11-29T10:05:27Z",
+    "report_count": 112,
+    "latest_report": "2026-11-29",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-29.html"
   },
   "reports": [
+    {
+      "date": "2026-11-29",
+      "date_display": "November 29, 2026",
+      "title": "AI Research Intelligence Brief — November 29, 2026",
+      "excerpt": "One randomized study and two Watchlist papers show why AI capability, transfer, outcomes, and action authority require separate evidence gates; eight traceable enhancements prioritize reversible controls.",
+      "topics": [
+        "Evaluation & Observability",
+        "Human-AI Workflow",
+        "Agentic AI",
+        "Safety & Governance",
+        "AI Security",
+        "Data & Knowledge Infrastructure"
+      ],
+      "path": "reports/2026-11-29.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-29.html",
+      "size_bytes": 59269,
+      "sha256": "3f5490b12ffbef4730f0f470de0eab387ce02963f580d72c188aa6a1be435be5"
+    },
     {
       "date": "2026-11-28",
       "date_display": "November 28, 2026",
