@@ -3,12 +3,31 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-11-30T10:17:47Z",
-    "report_count": 113,
-    "latest_report": "2026-11-30",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-30.html"
+    "generated_at_utc": "2026-12-01T10:10:10Z",
+    "report_count": 114,
+    "latest_report": "2026-12-01",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-01.html"
   },
   "reports": [
+    {
+      "date": "2026-12-01",
+      "date_display": "December 1, 2026",
+      "title": "AI Research Intelligence Brief — December 1, 2026",
+      "excerpt": "Three deep papers show why enterprises need tested action boundaries: executed near-miss graders, trace-replay orchestration audits, value provenance and multimodal deviation controls; nine research-traceable enhancements prioritize reversible experiments.",
+      "topics": [
+        "Agentic AI",
+        "Evaluation & Observability",
+        "AI Security",
+        "Multimodal",
+        "Safety & Governance",
+        "Human-AI Workflow",
+        "Data & Knowledge Infrastructure"
+      ],
+      "path": "reports/2026-12-01.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-01.html",
+      "size_bytes": 76170,
+      "sha256": "427efd876b9411380fb995b039f620d77d1e354b0be8eea59b690ac7ebe87032"
+    },
     {
       "date": "2026-11-30",
       "date_display": "November 30, 2026",
