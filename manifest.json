@@ -3,12 +3,31 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-01T10:13:19Z",
-    "report_count": 114,
-    "latest_report": "2026-12-01",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-01.html"
+    "generated_at_utc": "2026-12-02T10:07:24Z",
+    "report_count": 115,
+    "latest_report": "2026-12-02",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-02.html"
   },
   "reports": [
+    {
+      "date": "2026-12-02",
+      "date_display": "December 2, 2026",
+      "title": "AI Research Intelligence Brief — December 2, 2026",
+      "excerpt": "Three deep papers show why leaner agent harnesses require stronger assurance: lineage-aware evaluator recusal, environment-enforced safety, controlled evaluator evolution and noise-aware inference experiments; nine research-traceable enhancements prioritize reversible tests.",
+      "topics": [
+        "Agentic AI",
+        "Evaluation & Observability",
+        "Safety & Governance",
+        "AI Security",
+        "MLOps & Platform",
+        "Human-AI Workflow",
+        "Model & Inference"
+      ],
+      "path": "reports/2026-12-02.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-02.html",
+      "size_bytes": 76110,
+      "sha256": "9a7c66a1b496b264248bf1152966ce1073af11d1a7a22216ddd2eda0d2abfd59"
+    },
     {
       "date": "2026-12-01",
       "date_display": "December 1, 2026",
