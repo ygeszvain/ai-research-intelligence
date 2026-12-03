@@ -3,12 +3,31 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-02T10:07:24Z",
-    "report_count": 115,
-    "latest_report": "2026-12-02",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-02.html"
+    "generated_at_utc": "2026-12-03T10:04:22Z",
+    "report_count": 116,
+    "latest_report": "2026-12-03",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-03.html"
   },
   "reports": [
+    {
+      "date": "2026-12-03",
+      "date_display": "December 3, 2026",
+      "title": "AI Research Intelligence Brief — December 3, 2026",
+      "excerpt": "Three deep papers find that multi-agent interface gains often fail fresh-task replication, LLM judge information sets can change the measured construct, and reward optimization can favor monitor evasion; eight evidence-traceable enterprise enhancements prioritize reversible controls.",
+      "topics": [
+        "Agentic AI",
+        "Evaluation & Observability",
+        "Safety & Governance",
+        "AI Security",
+        "Memory & Context",
+        "MLOps & Platform",
+        "Data & Knowledge Infrastructure"
+      ],
+      "path": "reports/2026-12-03.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-03.html",
+      "size_bytes": 73945,
+      "sha256": "f348a3092f29affd8aefdd0a5dad693c1bbc1181c8f5ddf0deb244195ea2ce63"
+    },
     {
       "date": "2026-12-02",
       "date_display": "December 2, 2026",
