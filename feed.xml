@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel>
-<title>AI Research Intelligence</title>
-<link>https://ygeszvain.github.io/ai-research-intelligence/</link>
-<description>Evidence-grounded daily AI and machine-learning research intelligence.</description>
-<language>en-us</language>
+<rss version="2.0">
+<channel>
+  <title>AI Research Intelligence</title>
+  <link>https://ygeszvain.github.io/ai-research-intelligence/</link>
+  <description>Evidence-grounded AI research intelligence briefs.</description>
+  <language>en-us</language>
+  <item>
+    <title>AI Research Intelligence Brief — December 5, 2026</title>
+    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-05.html</link>
+    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-05.html</guid>
+    <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+    <description>Two full-paper analyses examine affective geometry and constrained uncertainty-aware decisions; two Watchlist perspectives add workflow and youth-safety boundaries, with eight traceable enterprise enhancements.</description>
+  </item>
   <item>
     <title>AI Research Intelligence Brief — December 4, 2026</title>
     <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-04.html</link>
@@ -277,11 +285,5 @@
     <pubDate>Tue, 27 Oct 2026 10:00:00 GMT</pubDate>
     <description>Three deep papers and two Watchlist papers examine inalienable human approval, claim smoothing, root-cause-analysis harnesses, autonomous research, and agent trust-boundary security.</description>
   </item>
-  <item>
-    <title>AI Research Intelligence Brief — October 26, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-26.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-26.html</guid>
-    <pubDate>Mon, 26 Oct 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers examine model–harness interactions, near-target prompt injection, evidence-gated analytical restraint, asynchronous execution, and composed-skill security.</description>
-  </item>
-</channel></rss>
+</channel>
+</rss>
