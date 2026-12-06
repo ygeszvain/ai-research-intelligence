@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-05T10:00:00Z",
-    "report_count": 118,
-    "latest_report": "2026-12-05",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-05.html"
+    "generated_at_utc": "2026-12-06T10:00:00Z",
+    "report_count": 119,
+    "latest_report": "2026-12-06",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-06.html"
   },
   "reports": [
+    {
+      "date": "2026-12-06",
+      "date_display": "December 6, 2026",
+      "title": "AI Research Intelligence Brief \u2014 December 6, 2026",
+      "excerpt": "Three deep papers examine live surgical AI reliability, multicenter pathology assistance, and cross-procedure surgical action recognition; two Watchlist papers add rationale and evidence-integrity controls, with nine traceable enterprise enhancements.",
+      "topics": [
+        "Multimodal",
+        "Evaluation & Observability",
+        "Human-AI Workflow",
+        "MLOps & Platform",
+        "Safety & Governance",
+        "Reasoning & Planning",
+        "Data & Knowledge Infrastructure",
+        "Agentic AI"
+      ],
+      "path": "reports/2026-12-06.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-06.html",
+      "size_bytes": 82433,
+      "sha256": "ba9f571fe0aabdde03a5db4a848a191965b44ce947724a1de9e318da277eeb42"
+    },
     {
       "date": "2026-12-05",
       "date_display": "December 5, 2026",
