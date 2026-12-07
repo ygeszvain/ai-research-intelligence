@@ -6,6 +6,13 @@
   <description>Evidence-grounded AI research intelligence briefs.</description>
   <language>en-us</language>
   <item>
+    <title>AI Research Intelligence Brief — December 7, 2026</title>
+    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-07.html</link>
+    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-07.html</guid>
+    <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
+    <description>Three deep papers show why model selection must preserve quality–support disagreement, structured medical data needs provenance and rights controls, and expert-rated feedback still requires outcome testing; two Watchlist papers add sociotechnical monitoring and agent-auditability signals, with ten traceable enterprise enhancements.</description>
+  </item>
+  <item>
     <title>AI Research Intelligence Brief — December 6, 2026</title>
     <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-06.html</link>
     <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-06.html</guid>
@@ -277,13 +284,6 @@
     <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-29.html</guid>
     <pubDate>Thu, 29 Oct 2026 10:00:00 GMT</pubDate>
     <description>Three deep papers and two Watchlist papers examine attention trust gates, distributed decision evidence, conversational telemetry privacy, synthetic tool-use diversity, and curated agent learning.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — October 28, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-28.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-28.html</guid>
-    <pubDate>Wed, 28 Oct 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers examine effect-inclusive productivity, MCP call authorization, policy-relative calibration, contextual PII masking, and deterministic-first routing.</description>
   </item>
 </channel>
 </rss>

@@ -3,16 +3,25 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-06T10:00:00Z",
-    "report_count": 119,
-    "latest_report": "2026-12-06",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-06.html"
+    "generated_at_utc": "2026-12-07T10:00:00Z",
+    "report_count": 120,
+    "latest_report": "2026-12-07",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-07.html"
   },
   "reports": [
     {
+      "date": "2026-12-07",
+      "title": "AI Research Intelligence Brief — December 7, 2026",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-07.html",
+      "file": "reports/2026-12-07.html",
+      "deep_papers": 3,
+      "watchlist_papers": 2,
+      "summary": "Three deep papers show why model selection must preserve quality–support disagreement, structured medical data needs provenance and rights controls, and expert-rated feedback still requires outcome testing; two Watchlist papers add sociotechnical monitoring and agent-auditability signals, with ten traceable enterprise enhancements."
+    },
+    {
       "date": "2026-12-06",
       "date_display": "December 6, 2026",
-      "title": "AI Research Intelligence Brief \u2014 December 6, 2026",
+      "title": "AI Research Intelligence Brief — December 6, 2026",
       "excerpt": "Three deep papers examine live surgical AI reliability, multicenter pathology assistance, and cross-procedure surgical action recognition; two Watchlist papers add rationale and evidence-integrity controls, with nine traceable enterprise enhancements.",
       "topics": [
         "Multimodal",
@@ -32,7 +41,7 @@
     {
       "date": "2026-12-05",
       "date_display": "December 5, 2026",
-      "title": "AI Research Intelligence Brief \u2014 December 5, 2026",
+      "title": "AI Research Intelligence Brief — December 5, 2026",
       "excerpt": "Two full-paper analyses examine affective geometry and constrained uncertainty-aware decisions; two Watchlist perspectives add workflow and youth-safety boundaries, with eight traceable enterprise enhancements.",
       "topics": [
         "Multimodal",
@@ -52,7 +61,7 @@
     {
       "date": "2026-12-04",
       "date_display": "December 4, 2026",
-      "title": "AI Research Intelligence Brief \u2014 December 4, 2026",
+      "title": "AI Research Intelligence Brief — December 4, 2026",
       "excerpt": "Three full-paper analyses separate task gains from editor gains, test delayed-credit experiential memory, and validate selective agent-drift escalation; nine evidence-traceable enterprise enhancements prioritize reversible controls.",
       "topics": [
         "Agentic AI",
@@ -72,7 +81,7 @@
     {
       "date": "2026-12-03",
       "date_display": "December 3, 2026",
-      "title": "AI Research Intelligence Brief \u2014 December 3, 2026",
+      "title": "AI Research Intelligence Brief — December 3, 2026",
       "excerpt": "Three deep papers find that multi-agent interface gains often fail fresh-task replication, LLM judge information sets can change the measured construct, and reward optimization can favor monitor evasion; eight evidence-traceable enterprise enhancements prioritize reversible controls.",
       "topics": [
         "Agentic AI",
@@ -91,7 +100,7 @@
     {
       "date": "2026-12-02",
       "date_display": "December 2, 2026",
-      "title": "AI Research Intelligence Brief \u2014 December 2, 2026",
+      "title": "AI Research Intelligence Brief — December 2, 2026",
       "excerpt": "Three deep papers show why leaner agent harnesses require stronger assurance: lineage-aware evaluator recusal, environment-enforced safety, controlled evaluator evolution and noise-aware inference experiments; nine research-traceable enhancements prioritize reversible tests.",
       "topics": [
         "Agentic AI",
@@ -110,7 +119,7 @@
     {
       "date": "2026-12-01",
       "date_display": "December 1, 2026",
-      "title": "AI Research Intelligence Brief \u2014 December 1, 2026",
+      "title": "AI Research Intelligence Brief — December 1, 2026",
       "excerpt": "Three deep papers show why enterprises need tested action boundaries: executed near-miss graders, trace-replay orchestration audits, value provenance and multimodal deviation controls; nine research-traceable enhancements prioritize reversible experiments.",
       "topics": [
         "Agentic AI",
@@ -129,7 +138,7 @@
     {
       "date": "2026-11-30",
       "date_display": "November 30, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 30, 2026",
+      "title": "AI Research Intelligence Brief — November 30, 2026",
       "excerpt": "Three deep papers and two Watchlist studies show why enterprises must evaluate models with their harnesses, verifiers, safety-severity metrics and serving economics; ten research-traceable enhancements prioritize reversible controls.",
       "topics": [
         "Agentic AI",
@@ -148,7 +157,7 @@
     {
       "date": "2026-11-29",
       "date_display": "November 29, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 29, 2026",
+      "title": "AI Research Intelligence Brief — November 29, 2026",
       "excerpt": "One randomized study and two Watchlist papers show why AI capability, transfer, outcomes, and action authority require separate evidence gates; eight traceable enhancements prioritize reversible controls.",
       "topics": [
         "Evaluation & Observability",
@@ -166,7 +175,7 @@
     {
       "date": "2026-11-28",
       "date_display": "November 28, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 28, 2026",
+      "title": "AI Research Intelligence Brief — November 28, 2026",
       "excerpt": "Three full-paper analyses separate generative capability from validated function and distinguish AI cost from climate impact; eight research-traceable enhancements prioritize reversible evidence controls.",
       "topics": [
         "Multimodal",
@@ -186,7 +195,7 @@
     {
       "date": "2026-11-27",
       "date_display": "November 27, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 27, 2026",
+      "title": "AI Research Intelligence Brief — November 27, 2026",
       "excerpt": "Two full-paper analyses show why enterprises should audit measurement quality and reward fidelity before scaling AI systems; eight research-traceable enhancements prioritize reversible experiments and shared evidence foundations.",
       "topics": [
         "Evaluation & Observability",
@@ -204,7 +213,7 @@
     {
       "date": "2026-11-26",
       "date_display": "November 26, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 26, 2026",
+      "title": "AI Research Intelligence Brief — November 26, 2026",
       "excerpt": "Three full-paper analyses show why enterprises should audit routeability, attack-policy legitimacy and evidence verifiability before optimizing AI controls; eight research-traceable enhancements prioritize reversible experiments and shared foundations.",
       "topics": [
         "Evaluation & Observability",
@@ -224,7 +233,7 @@
     {
       "date": "2026-11-25",
       "date_display": "November 25, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 25, 2026",
+      "title": "AI Research Intelligence Brief — November 25, 2026",
       "excerpt": "Three full-paper analyses show why reliable enterprise AI evaluation needs complete execution evidence, matched fault injection, human-grounded judge audits and task-stratified configuration testing; eight traceable future options prioritize reversible controls.",
       "topics": [
         "Evaluation & Observability",
@@ -244,7 +253,7 @@
     {
       "date": "2026-11-24",
       "date_display": "November 24, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 24, 2026",
+      "title": "AI Research Intelligence Brief — November 24, 2026",
       "excerpt": "Three full-paper analyses show that reliable enterprise AI needs program-scoped behavioral verification, risk-budgeted abstention whose assumptions are monitored, and executable replay that separates analysis quality from long-horizon decision value; eight traceable future options prioritize reversible controls.",
       "topics": [
         "Evaluation & Observability",
@@ -265,7 +274,7 @@
     {
       "date": "2026-11-23",
       "date_display": "November 23, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 23, 2026",
+      "title": "AI Research Intelligence Brief — November 23, 2026",
       "excerpt": "Four peer-reviewed papers show that deployment-unit splits, enforceable surrogate scope, and signal-based abstention are higher-leverage enterprise controls than another model endpoint; eight traceable future options prioritize reversible evidence infrastructure.",
       "topics": [
         "Evaluation & Observability",
@@ -283,7 +292,7 @@
     {
       "date": "2026-11-22",
       "date_display": "November 22, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 22, 2026",
+      "title": "AI Research Intelligence Brief — November 22, 2026",
       "excerpt": "Three peer-reviewed analyses show that enterprise AI can learn from calibrated active optimization, anomaly-gated generative screening, and explicit semantic coverage mapping; eight traceable future options prioritize reversible evidence infrastructure.",
       "topics": [
         "Evaluation & Observability",
@@ -301,7 +310,7 @@
     {
       "date": "2026-11-21",
       "date_display": "November 21, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 21, 2026",
+      "title": "AI Research Intelligence Brief — November 21, 2026",
       "excerpt": "Three peer-reviewed analyses show that enterprise AI should verify agent proposals through domain evidence, require equal-budget baseline parity, and separate exact explanations from predictive usefulness; eight traceable future options prioritize reversible controls.",
       "topics": [
         "Agentic AI",
@@ -320,7 +329,7 @@
     {
       "date": "2026-11-20",
       "date_display": "November 20, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 20, 2026",
+      "title": "AI Research Intelligence Brief — November 20, 2026",
       "excerpt": "Three deep analyses show that enterprise AI evaluation must test temporal cue integration, statistically qualify LLM annotators, verify executable artifacts, and treat judge interfaces as governed infrastructure; nine evidence-traceable options prioritize reversible controls.",
       "topics": [
         "Evaluation & Observability",
@@ -339,7 +348,7 @@
     {
       "date": "2026-11-19",
       "date_display": "November 19, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 19, 2026",
+      "title": "AI Research Intelligence Brief — November 19, 2026",
       "excerpt": "Three deep analyses show that enterprise AI should audit leakage, independently verify artifacts, route by workload, and measure failure-weighted cost; eight evidence-traceable options prioritize reversible pilots.",
       "topics": [
         "Evaluation & Observability",
@@ -359,7 +368,7 @@
     {
       "date": "2026-11-18",
       "date_display": "November 18, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 18, 2026",
+      "title": "AI Research Intelligence Brief — November 18, 2026",
       "excerpt": "Three deep papers show that verification architecture, skill lifecycle assurance, deployment-stack qualification, and deterministic safety floors are emerging as the practical control plane for enterprise agents; eight evidence-traceable options prioritize reversible pilots.",
       "topics": [
         "Evaluation & Observability",
@@ -379,7 +388,7 @@
     {
       "date": "2026-11-17",
       "date_display": "November 17, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 17, 2026",
+      "title": "AI Research Intelligence Brief — November 17, 2026",
       "excerpt": "Three deep analyses show that enterprise AI advantage increasingly depends on auditable scientific workflows, statistically resolved agent selection, and governed experience-driven cost control; eight evidence-traceable future options prioritize reversible experiments.",
       "topics": [
         "Agentic AI",
@@ -399,7 +408,7 @@
     {
       "date": "2026-11-16",
       "date_display": "November 16, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 16, 2026",
+      "title": "AI Research Intelligence Brief — November 16, 2026",
       "excerpt": "Three deep papers and two Watchlist papers show that dependable agents require reproducible workflow environments, verified policy-aware execution, and cell-level regression analytics; eight evidence-traceable enterprise options prioritize isolated evaluation before production action.",
       "topics": [
         "Agentic AI",
@@ -419,7 +428,7 @@
     {
       "date": "2026-11-15",
       "date_display": "November 15, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 15, 2026",
+      "title": "AI Research Intelligence Brief — November 15, 2026",
       "excerpt": "One peer-reviewed deep analysis shows that answer-level sources and accuracy warnings can reduce erroneous acceptance and increase verification in low-risk tasks; seven traceable enterprise options prioritize provenance, measurable selective reliance, and evidence inspection.",
       "topics": [
         "Human-AI Workflow",
@@ -436,7 +445,7 @@
     {
       "date": "2026-11-14",
       "date_display": "November 14, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 14, 2026",
+      "title": "AI Research Intelligence Brief — November 14, 2026",
       "excerpt": "Three deep analyses and two Watchlist papers show why enterprise AI should externalize authorization, value memory by downstream work saved, and treat evaluator validity as governed production infrastructure; nine traceable future options prioritize a consequence-aware control plane.",
       "topics": [
         "AI Security",
@@ -457,7 +466,7 @@
     {
       "date": "2026-11-13",
       "date_display": "November 13, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 13, 2026",
+      "title": "AI Research Intelligence Brief — November 13, 2026",
       "excerpt": "Three deep analyses and two Watchlist items show why reliable enterprise agents need authoritative effect receipts, commit-boundary checks, evidence-preserving context, and repeated adversarial validation; nine traceable enterprise options prioritize a consequence-aware control plane.",
       "topics": [
         "Agentic AI",
@@ -478,8 +487,8 @@
     {
       "date": "2026-11-12",
       "date_display": "November 12, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 12, 2026",
-      "excerpt": "Three deep analyses and two Watchlist items examine auditable human\u2013agent experimentation, activation-based topic monitoring, sparse long-context serving, interpretable time-series concepts, and multimodal forecasting; eight enterprise options prioritize separate evidence and control planes.",
+      "title": "AI Research Intelligence Brief — November 12, 2026",
+      "excerpt": "Three deep analyses and two Watchlist items examine auditable human–agent experimentation, activation-based topic monitoring, sparse long-context serving, interpretable time-series concepts, and multimodal forecasting; eight enterprise options prioritize separate evidence and control planes.",
       "topics": [
         "Agentic AI",
         "Evaluation & Observability",
@@ -501,7 +510,7 @@
     {
       "date": "2026-11-11",
       "date_display": "November 11, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 11, 2026",
+      "title": "AI Research Intelligence Brief — November 11, 2026",
       "excerpt": "Three deep analyses and two Watchlist items examine machine-checked software assurance, chain-of-thought monitorability, model-weight backdoors, multimodal grounding, and silent context evidence loss; eight enterprise options prioritize independently checkable controls.",
       "topics": [
         "AI Security",
@@ -524,7 +533,7 @@
     {
       "date": "2026-11-10",
       "date_display": "November 10, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 10, 2026",
+      "title": "AI Research Intelligence Brief — November 10, 2026",
       "excerpt": "Three deep analyses and two Watchlist items examine training-data interaction risks, deep-research evaluator reliability, reference-free UI quality assurance, end-to-end electronics design, and adaptive-precision inference; eight enterprise options prioritize composition-aware assurance.",
       "topics": [
         "AI Security",
@@ -546,7 +555,7 @@
     {
       "date": "2026-11-09",
       "date_display": "November 9, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 9, 2026",
+      "title": "AI Research Intelligence Brief — November 9, 2026",
       "excerpt": "Three deep analyses and two Watchlist items examine verified serving optimization, project-level delivery, multi-agent welfare behavior, proof-driven development, and deterministic scientific tools; nine enterprise options prioritize continuity, authenticated authority, and independently verified effects.",
       "topics": [
         "Agentic AI",
@@ -568,7 +577,7 @@
     {
       "date": "2026-11-08",
       "date_display": "November 8, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 8, 2026",
+      "title": "AI Research Intelligence Brief — November 8, 2026",
       "excerpt": "Three deep analyses and two Watchlist items examine raw scientific evidence, provenance-tiered agent memory, task-level AI adoption, path-validated cyber research, and controlled robot-learning worlds; eight enterprise options prioritize evidence that survives model interpretation.",
       "topics": [
         "Multimodal",
@@ -590,7 +599,7 @@
     {
       "date": "2026-11-07",
       "date_display": "November 7, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 7, 2026",
+      "title": "AI Research Intelligence Brief — November 7, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine continuous benchmark validation, policy-decision ground truth, reproducible inference, multi-turn backdoors, and distribution-shift calibration; eight enterprise options prioritize a versioned evaluation evidence plane.",
       "topics": [
         "Evaluation & Observability",
@@ -610,7 +619,7 @@
     {
       "date": "2026-11-06",
       "date_display": "November 6, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 6, 2026",
+      "title": "AI Research Intelligence Brief — November 6, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine cumulative agent reliability, requirement-state provenance, verified serving optimization, task-adaptive code representations, and trace contracts; nine enterprise options prioritize independently checkable state and delivery.",
       "topics": [
         "Agentic AI",
@@ -631,7 +640,7 @@
     {
       "date": "2026-11-05",
       "date_display": "November 5, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 5, 2026",
+      "title": "AI Research Intelligence Brief — November 5, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine execution-witnessed tool environments, precision-aware speculative serving, agent-built robot data, resource-aware tool scheduling, and correctness firewalls; eight enterprise options prioritize governed execution.",
       "topics": [
         "Agentic AI",
@@ -652,7 +661,7 @@
     {
       "date": "2026-11-04",
       "date_display": "November 4, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 4, 2026",
+      "title": "AI Research Intelligence Brief — November 4, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine inter-agent influence, semantic context compaction, web-agent fraud, verifier strength, and pre-action skill screening; nine enterprise options prioritize governed authority, state, and effects.",
       "topics": [
         "Agentic AI",
@@ -673,7 +682,7 @@
     {
       "date": "2026-11-03",
       "date_display": "November 3, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 3, 2026",
+      "title": "AI Research Intelligence Brief — November 3, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine harmful success, distributed-system diagnosis, enterprise requirement-to-delivery execution, evaluation input assurance, and continual harness regression; nine enterprise options prioritize effect-aware acceptance.",
       "topics": [
         "Agentic AI",
@@ -694,7 +703,7 @@
     {
       "date": "2026-11-02",
       "date_display": "November 2, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 2, 2026",
+      "title": "AI Research Intelligence Brief — November 2, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine contribution-scoped multi-agent repair, evidence-derived access-control policy, premise-first test-time search, failure memory, and persona-stratified evaluation; nine enterprise options prioritize validated state.",
       "topics": [
         "Agentic AI",
@@ -715,7 +724,7 @@
     {
       "date": "2026-11-01",
       "date_display": "November 1, 2026",
-      "title": "AI Research Intelligence Brief \u2014 November 1, 2026",
+      "title": "AI Research Intelligence Brief — November 1, 2026",
       "excerpt": "One deep technical report examines privacy-safe synthetic enterprise evaluation estates, multi-axis quality gates, exact ground truth, transfer validity, and eight evidence-traceable enterprise AI enhancement options.",
       "topics": [
         "Evaluation & Observability",
@@ -734,7 +743,7 @@
     {
       "date": "2026-10-31",
       "date_display": "October 31, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 31, 2026",
+      "title": "AI Research Intelligence Brief — October 31, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine evidence-seeking outcome verification, prefix executability, dynamic-state certification, pre-disclosure signals, and collaborative experimental science.",
       "topics": [
         "Agentic AI",
@@ -754,7 +763,7 @@
     {
       "date": "2026-10-30",
       "date_display": "October 30, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 30, 2026",
+      "title": "AI Research Intelligence Brief — October 30, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine replay-grounded outcomes, action authority and effects, selective information-gap repair, dynamic goal revision, and signed process evidence.",
       "topics": [
         "Agentic AI",
@@ -774,7 +783,7 @@
     {
       "date": "2026-10-29",
       "date_display": "October 29, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 29, 2026",
+      "title": "AI Research Intelligence Brief — October 29, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine attention trust gates, distributed decision evidence, conversational telemetry privacy, synthetic tool-use diversity, and curated agent learning.",
       "topics": [
         "Agentic AI",
@@ -794,7 +803,7 @@
     {
       "date": "2026-10-28",
       "date_display": "October 28, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 28, 2026",
+      "title": "AI Research Intelligence Brief — October 28, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine effect-inclusive productivity, MCP call authorization, policy-relative calibration, contextual PII masking, and deterministic-first routing.",
       "topics": [
         "Agentic AI",
@@ -814,7 +823,7 @@
     {
       "date": "2026-10-27",
       "date_display": "October 27, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 27, 2026",
+      "title": "AI Research Intelligence Brief — October 27, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine inalienable human approval, claim smoothing, root-cause-analysis harnesses, autonomous research, and agent trust-boundary security.",
       "topics": [
         "Agentic AI",
@@ -834,8 +843,8 @@
     {
       "date": "2026-10-26",
       "date_display": "October 26, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 26, 2026",
-      "excerpt": "Three deep papers and two Watchlist papers examine model\u2013harness interactions, near-target prompt injection, evidence-gated analytical restraint, asynchronous execution, and composed-skill security.",
+      "title": "AI Research Intelligence Brief — October 26, 2026",
+      "excerpt": "Three deep papers and two Watchlist papers examine model–harness interactions, near-target prompt injection, evidence-gated analytical restraint, asynchronous execution, and composed-skill security.",
       "topics": [
         "Agentic AI",
         "Reasoning & Planning",
@@ -854,7 +863,7 @@
     {
       "date": "2026-10-25",
       "date_display": "October 25, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 25, 2026",
+      "title": "AI Research Intelligence Brief — October 25, 2026",
       "excerpt": "Three deep papers and two Watchlist papers examine certified agent execution, cost-aware abstention, memory-governance failures, contestable data decisions, and the evidence behind recursive self-improvement claims.",
       "topics": [
         "Agentic AI",
@@ -874,7 +883,7 @@
     {
       "date": "2026-10-24",
       "date_display": "October 24, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 24, 2026",
+      "title": "AI Research Intelligence Brief — October 24, 2026",
       "excerpt": "Three deep analyses and two Watchlist papers examine selective auditing, confident human deference, bounded maintenance agents, memory deletion, and auditable regulatory evaluation; eight enterprise options prioritize explicit evidence and effect boundaries.",
       "topics": [
         "Agentic AI",
@@ -894,7 +903,7 @@
     {
       "date": "2026-10-23",
       "date_display": "October 23, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 23, 2026",
+      "title": "AI Research Intelligence Brief — October 23, 2026",
       "excerpt": "Three deep analyses and two Watchlist papers examine missing-evidence recovery, deployment-grounded control simulation, executable claim testing, adaptive phishing, and identifiability; seven enterprise options prioritize evidence before effect.",
       "topics": [
         "Agentic AI",
@@ -914,7 +923,7 @@
     {
       "date": "2026-10-22",
       "date_display": "October 22, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 22, 2026",
+      "title": "AI Research Intelligence Brief — October 22, 2026",
       "excerpt": "Three deep analyses and two Watchlist papers examine reversible agent actions, multi-turn coding evaluation, citation integrity, capability realization, and executable policy guards; eight enterprise options prioritize evidence before effect.",
       "topics": [
         "Agentic AI",
@@ -935,7 +944,7 @@
     {
       "date": "2026-10-21",
       "date_display": "October 21, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 21, 2026",
+      "title": "AI Research Intelligence Brief — October 21, 2026",
       "excerpt": "Three deep analyses and two Watchlist papers examine evolving multimodal records, agent-designed interfaces, tool-market distortion, recovery, and formal commitments; seven enterprise options prioritize evidence-bound capability admission.",
       "topics": [
         "RAG & Knowledge",
@@ -954,7 +963,7 @@
     {
       "date": "2026-10-20",
       "date_display": "October 20, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 20, 2026",
+      "title": "AI Research Intelligence Brief — October 20, 2026",
       "excerpt": "Three deep analyses and one Watchlist paper examine PRD acceptance, outcome/process qualification, memory-diagnostic confounding, and multi-metric compression; seven enterprise options prioritize reversible evaluation.",
       "topics": [
         "Evaluation & Observability",
@@ -973,7 +982,7 @@
     {
       "date": "2026-10-19",
       "date_display": "October 19, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 19, 2026",
+      "title": "AI Research Intelligence Brief — October 19, 2026",
       "excerpt": "Three deep analyses and two Watchlist papers examine decision-field privacy, MCP gateways, MLOps contracts, joint attack-task outcomes, and discovery economics; eight enterprise options prioritize reversible evaluation.",
       "topics": [
         "Evaluation & Observability",
@@ -992,7 +1001,7 @@
     {
       "date": "2026-10-18",
       "date_display": "October 18, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 18, 2026",
+      "title": "AI Research Intelligence Brief — October 18, 2026",
       "excerpt": "Two deep analyses and two Watchlist papers examine multilingual guard behavior, workflow deviations, input perturbations, and review-token costs; eight enterprise options prioritize reversible evaluation.",
       "topics": [
         "Evaluation & Observability",
@@ -1011,7 +1020,7 @@
     {
       "date": "2026-10-17",
       "date_display": "October 17, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 17, 2026",
+      "title": "AI Research Intelligence Brief — October 17, 2026",
       "excerpt": "Three deep papers examine premise validity, memory gains beyond compute, and evidence-structure difficulty beyond context length.",
       "topics": [
         "Evaluation & Observability",
@@ -1031,7 +1040,7 @@
     {
       "date": "2026-10-16",
       "date_display": "October 16, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 16, 2026",
+      "title": "AI Research Intelligence Brief — October 16, 2026",
       "excerpt": "Three deep papers show why reliable AI must inspect residual evidence, full policy traces, and harness limits rather than trusting surface outcomes alone.",
       "topics": [
         "Evaluation & Observability",
@@ -1051,7 +1060,7 @@
     {
       "date": "2026-10-15",
       "date_display": "October 15, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 15, 2026",
+      "title": "AI Research Intelligence Brief — October 15, 2026",
       "excerpt": "Three deep papers show why generated patches, cross-principal handoffs, and rendered multimodal instructions need independent acceptance before they gain durable enterprise authority.",
       "topics": [
         "AI Security",
@@ -1071,7 +1080,7 @@
     {
       "date": "2026-10-14",
       "date_display": "October 14, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 14, 2026",
+      "title": "AI Research Intelligence Brief — October 14, 2026",
       "excerpt": "Three deep papers show why consequential effects, memory records, and ordinary actions require policy-relevant state reconstruction before they gain enterprise authority.",
       "topics": [
         "Evaluation & Observability",
@@ -1090,7 +1099,7 @@
     {
       "date": "2026-10-13",
       "date_display": "October 13, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 13, 2026",
+      "title": "AI Research Intelligence Brief — October 13, 2026",
       "excerpt": "Three deep papers show why evolving policy, shared agent artifacts, and changing evidence each need a distinct, versioned authority boundary before they may govern consequential enterprise actions.",
       "topics": [
         "Evaluation & Observability",
@@ -1108,7 +1117,7 @@
     {
       "date": "2026-10-12",
       "date_display": "October 12, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 12, 2026",
+      "title": "AI Research Intelligence Brief — October 12, 2026",
       "excerpt": "Three deep papers show why reliable enterprise AI must close the loop from semantic tool selection to execution, from generated red-team scenarios to structural coverage, and from judge consensus to human-grounded validity.",
       "topics": [
         "Evaluation & Observability",
@@ -1126,7 +1135,7 @@
     {
       "date": "2026-10-11",
       "date_display": "October 11, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 11, 2026",
+      "title": "AI Research Intelligence Brief — October 11, 2026",
       "excerpt": "Three deep papers show why enterprise AI must qualify structured-output contracts, validate what aggregate scores measure, and evaluate model positions across repeated samples.",
       "topics": [
         "Evaluation & Observability",
@@ -1144,7 +1153,7 @@
     {
       "date": "2026-10-10",
       "date_display": "October 10, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 10, 2026",
+      "title": "AI Research Intelligence Brief — October 10, 2026",
       "excerpt": "Three deep papers show why reliable AI must prove that decisions depend on governing rules and cited evidence, while learned policies retain externally verified gains with deterministic rollback.",
       "topics": [
         "Agentic AI",
@@ -1162,7 +1171,7 @@
     {
       "date": "2026-10-09",
       "date_display": "October 9, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 9, 2026",
+      "title": "AI Research Intelligence Brief — October 9, 2026",
       "excerpt": "Three deep papers show why reliable agents must retain unfinished obligations, preserve unresolved evidence conflicts, and isolate authorization from attacker-controlled representations.",
       "topics": [
         "Agentic AI",
@@ -1180,7 +1189,7 @@
     {
       "date": "2026-10-08",
       "date_display": "October 8, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 8, 2026",
+      "title": "AI Research Intelligence Brief — October 8, 2026",
       "excerpt": "Three deep papers show why reliable agents need precommitted untrusted-influence contracts, productive time-budget qualification, and paired executable skill admission.",
       "topics": [
         "Agentic AI",
@@ -1198,7 +1207,7 @@
     {
       "date": "2026-10-07",
       "date_display": "October 7, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 7, 2026",
+      "title": "AI Research Intelligence Brief — October 7, 2026",
       "excerpt": "Three deep papers show why reliable AI needs evidence-bounded risk treatment, epistemic memory admission, and auditable reversibility assumptions for tool execution.",
       "topics": [
         "Agentic AI",
@@ -1216,7 +1225,7 @@
     {
       "date": "2026-10-06",
       "date_display": "October 6, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 6, 2026",
+      "title": "AI Research Intelligence Brief — October 6, 2026",
       "excerpt": "Three deep papers show why reliable AI needs runtime privacy enforcement, source-linked evidence for consequential decisions, and freshness-aware context custody.",
       "topics": [
         "Agentic AI",
@@ -1234,7 +1243,7 @@
     {
       "date": "2026-10-05",
       "date_display": "October 5, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 5, 2026",
+      "title": "AI Research Intelligence Brief — October 5, 2026",
       "excerpt": "Three deep papers show why reliable AI must preserve historical constraints until execution, retain diagnostic evidence under budget, and qualify memory as a complete lifecycle.",
       "topics": [
         "Agentic AI",
@@ -1252,7 +1261,7 @@
     {
       "date": "2026-10-04",
       "date_display": "October 4, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 4, 2026",
+      "title": "AI Research Intelligence Brief — October 4, 2026",
       "excerpt": "Three deep papers show why reliable AI must preserve evidence state, trace failures through dependencies, and challenge both disagreement and consensus before accepting artifacts.",
       "topics": [
         "Agentic AI",
@@ -1270,7 +1279,7 @@
     {
       "date": "2026-10-03",
       "date_display": "October 3, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 3, 2026",
+      "title": "AI Research Intelligence Brief — October 3, 2026",
       "excerpt": "Three deep papers show why reliable AI must identify causal memory effects, qualify the model-harness system, and route experience through reversible components.",
       "topics": [
         "Agentic AI",
@@ -1288,7 +1297,7 @@
     {
       "date": "2026-10-02",
       "date_display": "October 2, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 2, 2026",
+      "title": "AI Research Intelligence Brief — October 2, 2026",
       "excerpt": "Three deep papers show why more agent autonomy must follow better task information, candidate coverage, repeated-run evidence, and executable process contracts.",
       "topics": [
         "Agentic AI",
@@ -1306,7 +1315,7 @@
     {
       "date": "2026-10-01",
       "date_display": "October 1, 2026",
-      "title": "AI Research Intelligence Brief \u2014 October 1, 2026",
+      "title": "AI Research Intelligence Brief — October 1, 2026",
       "excerpt": "Three deep papers show why evaluation mechanics can be shared while task success, judge reliability, simulator validity, and objective trade-offs must be re-qualified.",
       "topics": [
         "Agentic AI",
@@ -1324,7 +1333,7 @@
     {
       "date": "2026-09-30",
       "date_display": "September 30, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 30, 2026",
+      "title": "AI Research Intelligence Brief — September 30, 2026",
       "excerpt": "Three deep papers show why reliable AI must distinguish declared plans, tool observations, durable effects, and benchmark score provenance.",
       "topics": [
         "Agentic AI",
@@ -1342,7 +1351,7 @@
     {
       "date": "2026-09-29",
       "date_display": "September 29, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 29, 2026",
+      "title": "AI Research Intelligence Brief — September 29, 2026",
       "excerpt": "Three deep papers show why reliable AI needs independent evidence at artifact-memory, post-failure claim, and verifier-optimization boundaries.",
       "topics": [
         "Agentic AI",
@@ -1360,7 +1369,7 @@
     {
       "date": "2026-09-28",
       "date_display": "September 28, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 28, 2026",
+      "title": "AI Research Intelligence Brief — September 28, 2026",
       "excerpt": "Three deep papers show why reliable AI must verify persistent effects, temporal applicability, and downstream context value.",
       "topics": [
         "Agentic AI",
@@ -1378,7 +1387,7 @@
     {
       "date": "2026-09-27",
       "date_display": "September 27, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 27, 2026",
+      "title": "AI Research Intelligence Brief — September 27, 2026",
       "excerpt": "Three deep papers show why enterprise AI needs repeatable behavioral measurement, intended-use validation, and independent specification authority.",
       "topics": [
         "Evaluation & Observability",
@@ -1396,7 +1405,7 @@
     {
       "date": "2026-09-26",
       "date_display": "September 26, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 26, 2026",
+      "title": "AI Research Intelligence Brief — September 26, 2026",
       "excerpt": "Three deep papers show why enterprise AI needs dated evaluation provenance, explicit source-of-truth rules, and action-effect evidence before routing or revision.",
       "topics": [
         "Evaluation & Observability",
@@ -1414,7 +1423,7 @@
     {
       "date": "2026-09-25",
       "date_display": "September 25, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 25, 2026",
+      "title": "AI Research Intelligence Brief — September 25, 2026",
       "excerpt": "Three deep papers show why enterprise agents need independent trace custody, stateful effect-level monitoring, and simulation that screens without replacing live acceptance.",
       "topics": [
         "AI Security",
@@ -1432,7 +1441,7 @@
     {
       "date": "2026-09-24",
       "date_display": "September 24, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 24, 2026",
+      "title": "AI Research Intelligence Brief — September 24, 2026",
       "excerpt": "Three deep papers show why enterprise AI should keep agent authority external, curate memory from traceable source evidence, and measure human outcomes before scaling.",
       "topics": [
         "AI Security",
@@ -1450,7 +1459,7 @@
     {
       "date": "2026-09-23",
       "date_display": "September 23, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 23, 2026",
+      "title": "AI Research Intelligence Brief — September 23, 2026",
       "excerpt": "Three deep papers show why enterprise AI should preserve uncertainty before commitment, prove deterministic-skill boundaries, and causally qualify reasoning oversight.",
       "topics": [
         "Memory & Context",
@@ -1468,7 +1477,7 @@
     {
       "date": "2026-09-22",
       "date_display": "September 22, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 22, 2026",
+      "title": "AI Research Intelligence Brief — September 22, 2026",
       "excerpt": "Three deep papers show why enterprise agent controls must govern relational and persistent state created by peers, active users, memory and self-authored rules.",
       "topics": [
         "Evaluation & Observability",
@@ -1486,7 +1495,7 @@
     {
       "date": "2026-09-21",
       "date_display": "September 21, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 21, 2026",
+      "title": "AI Research Intelligence Brief — September 21, 2026",
       "excerpt": "Three deep papers show why reliable enterprise AI needs separate evidence that an action is supportable, a workflow succeeds from its own state and withdrawn authority cannot still create a durable effect.",
       "topics": [
         "Evaluation & Observability",
@@ -1504,7 +1513,7 @@
     {
       "date": "2026-09-20",
       "date_display": "September 20, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 20, 2026",
+      "title": "AI Research Intelligence Brief — September 20, 2026",
       "excerpt": "Three deep papers show why reliable AI must preserve support boundaries, source-discovery paths and disagreement rather than compressing them into scores, answers or consensus.",
       "topics": [
         "Evaluation & Observability",
@@ -1522,7 +1531,7 @@
     {
       "date": "2026-09-19",
       "date_display": "September 19, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 19, 2026",
+      "title": "AI Research Intelligence Brief — September 19, 2026",
       "excerpt": "Three deep papers show why enterprise AI harness, retrieval and personalization policies must be qualified against model capability, resource budget, task stage and interaction history.",
       "topics": [
         "Agentic AI",
@@ -1540,7 +1549,7 @@
     {
       "date": "2026-09-18",
       "date_display": "September 18, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 18, 2026",
+      "title": "AI Research Intelligence Brief — September 18, 2026",
       "excerpt": "Three deep papers show why enterprise AI controls must resolve exact tool identities, challenge formal specifications with independent oracles, and preserve retrieved evidence through claims and citations.",
       "topics": [
         "AI Security",
@@ -1557,7 +1566,7 @@
     {
       "date": "2026-09-17",
       "date_display": "September 17, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 17, 2026",
+      "title": "AI Research Intelligence Brief — September 17, 2026",
       "excerpt": "Three deep papers show why enterprise agents need explicit evidence obligations before action, authoritative persistent-state checks after action, and executable admission tests before generated capabilities are reused.",
       "topics": [
         "Agentic AI",
@@ -1574,7 +1583,7 @@
     {
       "date": "2026-09-16",
       "date_display": "September 16, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 16, 2026",
+      "title": "AI Research Intelligence Brief — September 16, 2026",
       "excerpt": "Three papers show why enterprise agents must be qualified across stateful trajectories, accepted through native artifacts, and bounded by domain semantics before actions gain authority.",
       "topics": [
         "Agentic AI",
@@ -1591,7 +1600,7 @@
     {
       "date": "2026-09-15",
       "date_display": "September 15, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 15, 2026",
+      "title": "AI Research Intelligence Brief — September 15, 2026",
       "excerpt": "Three papers show that enterprise agents need preserved context provenance, task-bounded authority, and transaction evidence before external effects become durable.",
       "topics": [
         "AI Security",
@@ -1608,7 +1617,7 @@
     {
       "date": "2026-09-14",
       "date_display": "September 14, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 14, 2026",
+      "title": "AI Research Intelligence Brief — September 14, 2026",
       "excerpt": "Three papers show that evaluation must observe the whole deployed surface, match finite opportunities, and audit the ground truth before a score can support an enterprise decision.",
       "topics": [
         "Evaluation & Observability",
@@ -1625,7 +1634,7 @@
     {
       "date": "2026-09-13",
       "date_display": "September 13, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 13, 2026",
+      "title": "AI Research Intelligence Brief — September 13, 2026",
       "excerpt": "Three papers show why correct answers, reusable skills, and benchmark scores need separate evidence contracts before they gain enterprise authority.",
       "topics": [
         "Evaluation & Observability",
@@ -1642,7 +1651,7 @@
     {
       "date": "2026-09-12",
       "date_display": "September 12, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 12, 2026",
+      "title": "AI Research Intelligence Brief — September 12, 2026",
       "excerpt": "Three papers show that reliable enterprise agents need explicit admission decisions before a memory is written, a ready model turn is released, or a high-confidence case is automatically disposed.",
       "topics": [
         "Memory & Context",
@@ -1659,7 +1668,7 @@
     {
       "date": "2026-09-11",
       "date_display": "September 11, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 11, 2026",
+      "title": "AI Research Intelligence Brief — September 11, 2026",
       "excerpt": "Three papers show that safety, confidence semantics, and infrastructure economics must be re-qualified after retrieval, routing, or high-fanout execution changes the system around a model.",
       "topics": [
         "RAG & Knowledge",
@@ -1676,7 +1685,7 @@
     {
       "date": "2026-09-10",
       "date_display": "September 10, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 10, 2026",
+      "title": "AI Research Intelligence Brief — September 10, 2026",
       "excerpt": "Three papers show that reliability proxies need explicit targets and independent evaluators: exact enterprise ground truth, decision-specific early-exit signals, and cross-model disagreement with shared-error controls.",
       "topics": [
         "Evaluation & Observability",
@@ -1693,7 +1702,7 @@
     {
       "date": "2026-09-09",
       "date_display": "September 9, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 9, 2026",
+      "title": "AI Research Intelligence Brief — September 9, 2026",
       "excerpt": "Three papers show that enterprise AI needs boundary controls where information becomes authority: enforce memory revocation before context assembly, keep executable critics independent from repair, and diagnose search failures by stage before changing the model.",
       "topics": [
         "Memory & Context",
@@ -1710,7 +1719,7 @@
     {
       "date": "2026-09-08",
       "date_display": "September 8, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 8, 2026",
+      "title": "AI Research Intelligence Brief — September 8, 2026",
       "excerpt": "Three papers show that durable enterprise AI requires behavioral contracts around what persists, what explains, and what acts: rehearse memory migrations, test explanations with interventions, and verify hybrid action over shared state.",
       "topics": [
         "Memory & Context",
@@ -1727,7 +1736,7 @@
     {
       "date": "2026-09-07",
       "date_display": "September 7, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 7, 2026",
+      "title": "AI Research Intelligence Brief — September 7, 2026",
       "excerpt": "Three papers show that reliable AI systems need protected objectives and identity-preserving evidence contracts: visible scores can diverge from true capability, selected evidence can disappear before reading, and fixed retrieval plans under-expand as evidence demands grow.",
       "topics": [
         "Evaluation & Observability",
@@ -1744,7 +1753,7 @@
     {
       "date": "2026-09-06",
       "date_display": "September 6, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 6, 2026",
+      "title": "AI Research Intelligence Brief — September 6, 2026",
       "excerpt": "Three peer-reviewed papers show why aggregate AI performance is incomplete: subgroup and topic slices, accountable appeal paths, and typed graph sampling expose failures hidden by averages.",
       "topics": [
         "Evaluation",
@@ -1761,7 +1770,7 @@
     {
       "date": "2026-09-05",
       "date_display": "September 5, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 5, 2026",
+      "title": "AI Research Intelligence Brief — September 5, 2026",
       "excerpt": "Three papers converge on a governed learning substrate: quarantine shared knowledge, trace every feedback-to-policy update, and independently validate the rubrics and step credit that shape agent behavior.",
       "topics": [
         "Agentic AI",
@@ -1778,7 +1787,7 @@
     {
       "date": "2026-09-04",
       "date_display": "September 4, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 4, 2026",
+      "title": "AI Research Intelligence Brief — September 4, 2026",
       "excerpt": "Three papers show why AI evaluation must be treated as a measurement supply chain: observers drift, serving adapters censor tool calls, and predictive quality can conceal safety violations.",
       "topics": [
         "Evaluation",
@@ -1795,7 +1804,7 @@
     {
       "date": "2026-09-03",
       "date_display": "September 3, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 3, 2026",
+      "title": "AI Research Intelligence Brief — September 3, 2026",
       "excerpt": "Three new papers converge on a practical control-plane design for enterprise agents: reversible data state, measurable causal coverage, and domain-calibrated failure detection.",
       "topics": [
         "RAG & Knowledge",
@@ -1812,8 +1821,8 @@
     {
       "date": "2026-09-02",
       "date_display": "September 2, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 2, 2026",
-      "excerpt": "September 2, 2026 \u00b7 Three deep papers, two Watchlist papers \u00b7 Central signal: an AI control loop cannot validate itself through the same judge it is optimizing against. Reliable long-horizon systems need independent truth lanes, typed trace state, and dependency-aware failure diagnosis.",
+      "title": "AI Research Intelligence Brief — September 2, 2026",
+      "excerpt": "September 2, 2026 · Three deep papers, two Watchlist papers · Central signal: an AI control loop cannot validate itself through the same judge it is optimizing against. Reliable long-horizon systems need independent truth lanes, typed trace state, and dependency-aware failure diagnosis.",
       "topics": [
         "Evaluation",
         "Memory & Context",
@@ -1829,12 +1838,12 @@
     {
       "date": "2026-09-01",
       "date_display": "September 1, 2026",
-      "title": "AI Research Intelligence Brief \u2014 September 1, 2026",
-      "excerpt": "Strongest signal: fresh evidence reinforces a deployment lesson: high retrospective discrimination does not establish operational value. Enterprise release gates should measure prevalence-sensitive precision, heterogeneity, external transfer, downstream outcomes, and human reliance\u2014not benchmark score alone.",
+      "title": "AI Research Intelligence Brief — September 1, 2026",
+      "excerpt": "Strongest signal: fresh evidence reinforces a deployment lesson: high retrospective discrimination does not establish operational value. Enterprise release gates should measure prevalence-sensitive precision, heterogeneity, external transfer, downstream outcomes, and human reliance—not benchmark score alone.",
       "topics": [
         "Evaluation",
         "Applied AI",
-        "Human\u2013AI Workflow",
+        "Human–AI Workflow",
         "RAG & Knowledge",
         "Inference & Infrastructure"
       ],
@@ -1846,8 +1855,8 @@
     {
       "date": "2026-08-29",
       "date_display": "August 29, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 29, 2026",
-      "excerpt": "Today\u2019s strongest signal is that reliable enterprise AI should bind generation to a stronger decision process: probabilistic uncertainty for choosing experiments, claim-level provenance for synthesizing evidence, and human-centered translation gates before high-stakes adoption. Capability alone is not the control plane.",
+      "title": "AI Research Intelligence Brief — August 29, 2026",
+      "excerpt": "Today’s strongest signal is that reliable enterprise AI should bind generation to a stronger decision process: probabilistic uncertainty for choosing experiments, claim-level provenance for synthesizing evidence, and human-centered translation gates before high-stakes adoption. Capability alone is not the control plane.",
       "topics": [
         "RAG & Knowledge",
         "Evaluation",
@@ -1863,8 +1872,8 @@
     {
       "date": "2026-08-28",
       "date_display": "August 28, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 28, 2026",
-      "excerpt": "Today\u2019s strongest signal is about authority: models can mistake authoritative presentation or tool-provided instructions for permission, while enterprise knowledge systems lose temporal and relational fidelity as scale grows. The architectural response is to separate evidence from authority, execution intent from authorization, and retrieval convenience from verified temporal state.",
+      "title": "AI Research Intelligence Brief — August 28, 2026",
+      "excerpt": "Today’s strongest signal is about authority: models can mistake authoritative presentation or tool-provided instructions for permission, while enterprise knowledge systems lose temporal and relational fidelity as scale grows. The architectural response is to separate evidence from authority, execution intent from authorization, and retrieval convenience from verified temporal state.",
       "topics": [
         "RAG & Knowledge",
         "Safety & Security",
@@ -1880,8 +1889,8 @@
     {
       "date": "2026-08-27",
       "date_display": "August 27, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 27, 2026",
-      "excerpt": "The strongest new signal is architectural: enterprise agents need three separate control planes\u2014semantic fidelity, resource-feasible execution, and set-level outcome coverage. A successful run, a valid plan, or a diverse-looking answer set is not sufficient evidence of reliable business value.",
+      "title": "AI Research Intelligence Brief — August 27, 2026",
+      "excerpt": "The strongest new signal is architectural: enterprise agents need three separate control planes—semantic fidelity, resource-feasible execution, and set-level outcome coverage. A successful run, a valid plan, or a diverse-looking answer set is not sufficient evidence of reliable business value.",
       "topics": [
         "RAG & Knowledge",
         "Evaluation",
@@ -1897,8 +1906,8 @@
     {
       "date": "2026-08-26",
       "date_display": "August 26, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 26, 2026",
-      "excerpt": "Primary signal: reliable enterprise AI will depend less on \u201cmore context\u201d or \u201cmore autonomy\u201d than on whether systems can integrate the right evidence, preserve obligations across long workflows, and invoke the right policy at the right moment.",
+      "title": "AI Research Intelligence Brief — August 26, 2026",
+      "excerpt": "Primary signal: reliable enterprise AI will depend less on “more context” or “more autonomy” than on whether systems can integrate the right evidence, preserve obligations across long workflows, and invoke the right policy at the right moment.",
       "topics": [
         "Safety & Security",
         "Memory & Context",
@@ -1914,14 +1923,14 @@
     {
       "date": "2026-08-25",
       "date_display": "August 25, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 25, 2026",
-      "excerpt": "August 25, 2026 \u00b7 Newly published research on silent model failure, synthetic-data semantics, forecasting discipline, and AI-agent software quality. Results are author-reported unless explicitly labeled otherwise.",
+      "title": "AI Research Intelligence Brief — August 25, 2026",
+      "excerpt": "August 25, 2026 · Newly published research on silent model failure, synthetic-data semantics, forecasting discipline, and AI-agent software quality. Results are author-reported unless explicitly labeled otherwise.",
       "topics": [
         "Evaluation",
         "RAG & Knowledge",
         "Applied AI",
         "Safety & Security",
-        "Human\u2013AI Workflow"
+        "Human–AI Workflow"
       ],
       "path": "reports/2026-08-25.html",
       "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-08-25.html",
@@ -1931,8 +1940,8 @@
     {
       "date": "2026-08-24",
       "date_display": "August 24, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 24, 2026",
-      "excerpt": "August 24, 2026 \u00b7 A deliberately narrow review of new peer-reviewed AI/ML research with enterprise architecture relevance. Research claims are separated from author interpretation and enterprise inference.",
+      "title": "AI Research Intelligence Brief — August 24, 2026",
+      "excerpt": "August 24, 2026 · A deliberately narrow review of new peer-reviewed AI/ML research with enterprise architecture relevance. Research claims are separated from author interpretation and enterprise inference.",
       "topics": [
         "Evaluation",
         "RAG & Knowledge",
@@ -1948,8 +1957,8 @@
     {
       "date": "2026-08-21",
       "date_display": "August 21, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 21, 2026",
-      "excerpt": "Persistent agent state is moving from \u201cmore memory\u201d toward governed state, attributable evidence, agent-ready data, and runtime resource control.",
+      "title": "AI Research Intelligence Brief — August 21, 2026",
+      "excerpt": "Persistent agent state is moving from “more memory” toward governed state, attributable evidence, agent-ready data, and runtime resource control.",
       "topics": [
         "Memory & Context",
         "RAG & Knowledge",
@@ -1965,7 +1974,7 @@
     {
       "date": "2026-08-20",
       "date_display": "August 20, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 20, 2026",
+      "title": "AI Research Intelligence Brief — August 20, 2026",
       "excerpt": "The strongest signal is architectural: reliable agents need structured substrates, semantics-preserving robustness tests, and deterministic verification boundaries. Model capability alone is not the control plane.",
       "topics": [
         "RAG & Knowledge",
@@ -1982,8 +1991,8 @@
     {
       "date": "2026-08-19",
       "date_display": "August 19, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 19, 2026",
-      "excerpt": "Today\u2019s strongest research signal is that AI value depends on the interface between machine evidence and human or operational judgment. Machine-discovered strategies can persist through people, but automated selection and safety evaluation fail when their validity assumptions are hidden.",
+      "title": "AI Research Intelligence Brief — August 19, 2026",
+      "excerpt": "Today’s strongest research signal is that AI value depends on the interface between machine evidence and human or operational judgment. Machine-discovered strategies can persist through people, but automated selection and safety evaluation fail when their validity assumptions are hidden.",
       "topics": [
         "Evaluation",
         "Safety & Security",
@@ -1999,8 +2008,8 @@
     {
       "date": "2026-08-18",
       "date_display": "August 18, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 18, 2026",
-      "excerpt": "Today\u2019s research signal is not \u201cbetter models.\u201d It is the need to make evidence itself governable: contrastive cases must expose response bias, annotator provenance must remain visible, and agent-written facts must carry time, authority, policy, and replayable verdicts.",
+      "title": "AI Research Intelligence Brief — August 18, 2026",
+      "excerpt": "Today’s research signal is not “better models.” It is the need to make evidence itself governable: contrastive cases must expose response bias, annotator provenance must remain visible, and agent-written facts must carry time, authority, policy, and replayable verdicts.",
       "topics": [
         "Evaluation",
         "Applied AI",
@@ -2016,8 +2025,8 @@
     {
       "date": "2026-08-17",
       "date_display": "August 17, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 17, 2026",
-      "excerpt": "Today\u2019s strongest signal: AI reliability must be measured at the granularity where failure occurs\u2014individual requests, evolving environments, and persistent system state\u2014not only through aggregate benchmark scores.",
+      "title": "AI Research Intelligence Brief — August 17, 2026",
+      "excerpt": "Today’s strongest signal: AI reliability must be measured at the granularity where failure occurs—individual requests, evolving environments, and persistent system state—not only through aggregate benchmark scores.",
       "topics": [
         "Memory & Context",
         "Evaluation",
@@ -2033,8 +2042,8 @@
     {
       "date": "2026-08-16",
       "date_display": "August 16, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 16, 2026",
-      "excerpt": "Today\u2019s strongest signal: consequential AI systems need two different kinds of operational discipline\u2014calibrated decision support at the application layer and workload-aware runtime selection beneath it.",
+      "title": "AI Research Intelligence Brief — August 16, 2026",
+      "excerpt": "Today’s strongest signal: consequential AI systems need two different kinds of operational discipline—calibrated decision support at the application layer and workload-aware runtime selection beneath it.",
       "topics": [
         "Inference & Infrastructure",
         "Applied AI",
@@ -2050,8 +2059,8 @@
     {
       "date": "2026-08-15",
       "date_display": "August 15, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 15, 2026",
-      "excerpt": "Today\u2019s strongest signal: enterprise AI reliability depends as much on the execution path, trajectory controls, and inference scheduler as on the model\u2014making those layers measurable is now a practical architectural priority.",
+      "title": "AI Research Intelligence Brief — August 15, 2026",
+      "excerpt": "Today’s strongest signal: enterprise AI reliability depends as much on the execution path, trajectory controls, and inference scheduler as on the model—making those layers measurable is now a practical architectural priority.",
       "topics": [
         "Inference & Infrastructure",
         "Memory & Context",
@@ -2067,8 +2076,8 @@
     {
       "date": "2026-08-14",
       "date_display": "August 14, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 14, 2026",
-      "excerpt": "Today\u2019s strongest signal: reliable enterprise AI is shifting from model-centric optimization toward governed composition\u2014semantic resource contracts, domain tools, process-level verification, and human enactment workflows.",
+      "title": "AI Research Intelligence Brief — August 14, 2026",
+      "excerpt": "Today’s strongest signal: reliable enterprise AI is shifting from model-centric optimization toward governed composition—semantic resource contracts, domain tools, process-level verification, and human enactment workflows.",
       "topics": [
         "Agentic AI",
         "Inference & Infrastructure",
@@ -2084,8 +2093,8 @@
     {
       "date": "2026-08-13",
       "date_display": "August 13, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 13, 2026",
-      "excerpt": "Today\u2019s strongest signal: agent reliability failures increasingly originate in the control plane around the model\u2014skills, retrieved evidence, tool policies, and evaluation design\u2014not merely in model intelligence.",
+      "title": "AI Research Intelligence Brief — August 13, 2026",
+      "excerpt": "Today’s strongest signal: agent reliability failures increasingly originate in the control plane around the model—skills, retrieved evidence, tool policies, and evaluation design—not merely in model intelligence.",
       "topics": [
         "Evaluation",
         "RAG & Knowledge",
@@ -2101,8 +2110,8 @@
     {
       "date": "2026-08-12",
       "date_display": "August 12, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 12, 2026",
-      "excerpt": "August 12, 2026 \u2014 adaptive research systems are moving from \u201cone model, one context\u201d toward explicit orchestration of research state, reusable skills, and controlled experimental worlds.",
+      "title": "AI Research Intelligence Brief — August 12, 2026",
+      "excerpt": "August 12, 2026 — adaptive research systems are moving from “one model, one context” toward explicit orchestration of research state, reusable skills, and controlled experimental worlds.",
       "topics": [
         "Memory & Context",
         "Applied AI",
@@ -2118,8 +2127,8 @@
     {
       "date": "2026-08-11",
       "date_display": "August 11, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 11, 2026",
-      "excerpt": "Today\u2019s strongest signal is architectural: agents are becoming more credible when the surrounding system can learn from failures, prove obligations before execution, and diagnose which retained state caused an answer to break .",
+      "title": "AI Research Intelligence Brief — August 11, 2026",
+      "excerpt": "Today’s strongest signal is architectural: agents are becoming more credible when the surrounding system can learn from failures, prove obligations before execution, and diagnose which retained state caused an answer to break .",
       "topics": [
         "Evaluation",
         "Safety & Security",
@@ -2135,14 +2144,14 @@
     {
       "date": "2026-08-10",
       "date_display": "August 10, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 10, 2026",
-      "excerpt": "Today\u2019s strongest signal is not another leap in general model capability. It is a shift toward training and evaluating agents against verifiable intermediate evidence : executed statistical tests, clinician-rated longitudinal behavior, and provenance-correct financial retrieval.",
+      "title": "AI Research Intelligence Brief — August 10, 2026",
+      "excerpt": "Today’s strongest signal is not another leap in general model capability. It is a shift toward training and evaluating agents against verifiable intermediate evidence : executed statistical tests, clinician-rated longitudinal behavior, and provenance-correct financial retrieval.",
       "topics": [
         "Applied AI",
         "Evaluation",
         "RAG & Knowledge",
         "Agentic AI",
-        "Human\u2013AI Workflow"
+        "Human–AI Workflow"
       ],
       "path": "reports/2026-08-10.html",
       "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-08-10.html",
@@ -2152,8 +2161,8 @@
     {
       "date": "2026-08-09",
       "date_display": "August 9, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 9, 2026",
-      "excerpt": "August 9, 2026 \u00b7 Today\u2019s signal: enterprise AI advantage is moving into the control plane\u2014routing routine work deterministically, adapting serving topology at runtime, and carrying verifiable provenance through the AI supply chain.",
+      "title": "AI Research Intelligence Brief — August 9, 2026",
+      "excerpt": "August 9, 2026 · Today’s signal: enterprise AI advantage is moving into the control plane—routing routine work deterministically, adapting serving topology at runtime, and carrying verifiable provenance through the AI supply chain.",
       "topics": [
         "Inference & Infrastructure",
         "Applied AI",
@@ -2169,8 +2178,8 @@
     {
       "date": "2026-08-08",
       "date_display": "August 8, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 8, 2026",
-      "excerpt": "August 8, 2026 \u00b7 Today\u2019s research signal: agent quality increasingly depends on the reliability of the surrounding system\u2014history, harnesses, evaluation boundaries, and traceable evidence\u2014not model weights alone.",
+      "title": "AI Research Intelligence Brief — August 8, 2026",
+      "excerpt": "August 8, 2026 · Today’s research signal: agent quality increasingly depends on the reliability of the surrounding system—history, harnesses, evaluation boundaries, and traceable evidence—not model weights alone.",
       "topics": [
         "Evaluation",
         "Memory & Context",
@@ -2186,7 +2195,7 @@
     {
       "date": "2026-08-06",
       "date_display": "August 6, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 6, 2026",
+      "title": "AI Research Intelligence Brief — August 6, 2026",
       "excerpt": "Research opportunities: reproduce on H100/B200/TPU and managed cloud; randomize workflow order; publish trace schemas; compare predictive vs hint-driven scheduling; test tenant isolation and adversarial tool bursts; quantify statistical uncertainty; and study cost-aware scheduling under heterogeneous model gateways.",
       "topics": [
         "Memory & Context",
@@ -2203,8 +2212,8 @@
     {
       "date": "2026-08-05",
       "date_display": "August 5, 2026",
-      "title": "AI Research Intelligence Brief \u2014 August 5, 2026",
-      "excerpt": "AI Research Intelligence Brief for August 5, 2026 \u2014 visual executive dashboard based on newly submitted arXiv papers.",
+      "title": "AI Research Intelligence Brief — August 5, 2026",
+      "excerpt": "AI Research Intelligence Brief for August 5, 2026 — visual executive dashboard based on newly submitted arXiv papers.",
       "topics": [
         "Agentic AI",
         "Evaluation",
