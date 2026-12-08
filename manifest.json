@@ -3,12 +3,34 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-07T10:00:00Z",
-    "report_count": 120,
-    "latest_report": "2026-12-07",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-07.html"
+    "generated_at_utc": "2026-12-08T10:00:00Z",
+    "report_count": 121,
+    "latest_report": "2026-12-08",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-08.html"
   },
   "reports": [
+    {
+      "date": "2026-12-08",
+      "date_display": "December 8, 2026",
+      "title": "AI Research Intelligence Brief — December 8, 2026",
+      "excerpt": "Two peer-reviewed studies and one deeply audited preprint show that controlled tool interfaces, repeated multimodal evaluation and strict preservation audits are actionable now; two Watchlist papers add memory-lineage and research-quality requirements, with ten traceable enterprise enhancements.",
+      "topics": [
+        "Agentic AI",
+        "Evaluation & Observability",
+        "Multimodal",
+        "AI Security",
+        "Memory & Context",
+        "Data & Knowledge Infrastructure",
+        "Safety & Governance",
+        "MLOps & Platform"
+      ],
+      "path": "reports/2026-12-08.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-08.html",
+      "size_bytes": 92704,
+      "sha256": "28560b2aaa68dfca5a3fcaff97ad9162dd0e4a7c1896f6c90d53ae5596d405e7",
+      "deep_papers": 3,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-07",
       "title": "AI Research Intelligence Brief — December 7, 2026",

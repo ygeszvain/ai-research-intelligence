@@ -1,289 +1,289 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
-<channel>
-  <title>AI Research Intelligence</title>
-  <link>https://ygeszvain.github.io/ai-research-intelligence/</link>
-  <description>Evidence-grounded AI research intelligence briefs.</description>
-  <language>en-us</language>
-  <item>
-    <title>AI Research Intelligence Brief — December 7, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-07.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-07.html</guid>
-    <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers show why model selection must preserve quality–support disagreement, structured medical data needs provenance and rights controls, and expert-rated feedback still requires outcome testing; two Watchlist papers add sociotechnical monitoring and agent-auditability signals, with ten traceable enterprise enhancements.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — December 6, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-06.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-06.html</guid>
-    <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers examine live surgical AI reliability, multicenter pathology assistance, and cross-procedure surgical action recognition; two Watchlist papers add rationale and evidence-integrity controls, with nine traceable enterprise enhancements.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — December 5, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-05.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-05.html</guid>
-    <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
-    <description>Two full-paper analyses examine affective geometry and constrained uncertainty-aware decisions; two Watchlist perspectives add workflow and youth-safety boundaries, with eight traceable enterprise enhancements.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — December 4, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-04.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-04.html</guid>
-    <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
-    <description>Three full-paper analyses separate task gains from editor gains, test delayed-credit experiential memory, and validate selective agent-drift escalation; nine evidence-traceable enterprise enhancements prioritize reversible controls.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — December 3, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-03.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-03.html</guid>
-    <pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers find that multi-agent interface gains often fail fresh-task replication, LLM judge information sets can change the measured construct, and reward optimization can favor monitor evasion; eight evidence-traceable enterprise enhancements prioritize reversible controls.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — December 2, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-02.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-02.html</guid>
-    <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers show why leaner agent harnesses require stronger assurance: lineage-aware evaluator recusal, environment-enforced safety, controlled evaluator evolution and noise-aware inference experiments; nine research-traceable enhancements prioritize reversible tests.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — December 1, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-01.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-01.html</guid>
-    <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers show why enterprises need tested action boundaries: executed near-miss graders, trace-replay orchestration audits, value provenance and multimodal deviation controls; nine research-traceable enhancements prioritize reversible experiments.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 30, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-30.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-30.html</guid>
-    <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist studies show why enterprises must evaluate models with their harnesses, verifiers, safety-severity metrics and serving economics; ten research-traceable enhancements prioritize reversible controls.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 29, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-29.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-29.html</guid>
-    <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
-    <description>One randomized study and two Watchlist papers show why AI capability, transfer, outcomes, and action authority require separate evidence gates; eight traceable enhancements prioritize reversible controls.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 28, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-28.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-28.html</guid>
-    <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three full-paper analyses separate generative capability from validated function and distinguish AI cost from climate impact; eight research-traceable enhancements prioritize reversible evidence controls.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 27, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-27.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-27.html</guid>
-    <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Two full-paper analyses show why enterprises should audit measurement quality and reward fidelity before scaling AI systems; eight research-traceable enhancements prioritize reversible experiments and shared evidence foundations.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 26, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-26.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-26.html</guid>
-    <pubDate>Thu, 26 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three full-paper analyses show why enterprises should audit routeability, attack-policy legitimacy and evidence verifiability before optimizing AI controls; eight research-traceable enhancements prioritize reversible experiments and shared foundations.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 25, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-25.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-25.html</guid>
-    <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three full-paper analyses show why reliable enterprise AI evaluation needs complete execution evidence, matched fault injection, human-grounded judge audits and task-stratified configuration testing; eight traceable future options prioritize reversible controls.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 24, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-24.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-24.html</guid>
-    <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three full-paper analyses show that reliable enterprise AI needs program-scoped behavioral verification, risk-budgeted abstention whose assumptions are monitored, and executable replay that separates analysis quality from long-horizon decision value; eight traceable future options prioritize reversible controls.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 23, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-23.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-23.html</guid>
-    <pubDate>Mon, 23 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Four peer-reviewed papers show that deployment-unit splits, enforceable surrogate scope, and signal-based abstention are higher-leverage enterprise controls than another model endpoint; eight traceable future options prioritize reversible evidence infrastructure.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 22, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-22.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-22.html</guid>
-    <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three peer-reviewed analyses show that enterprise AI can learn from calibrated active optimization, anomaly-gated generative screening, and explicit semantic coverage mapping; eight traceable future options prioritize reversible evidence infrastructure.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 21, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-21.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-21.html</guid>
-    <pubDate>Sat, 21 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three peer-reviewed analyses show that enterprise AI should verify agent proposals through domain evidence, require equal-budget baseline parity, and separate exact explanations from predictive usefulness; eight traceable future options prioritize reversible controls.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 20, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-20.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-20.html</guid>
-    <pubDate>Fri, 20 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep analyses show that enterprise AI evaluation must test temporal cue integration, statistically qualify LLM annotators, verify executable artifacts, and treat judge interfaces as governed infrastructure; nine evidence-traceable options prioritize reversible controls.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 19, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-19.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-19.html</guid>
-    <pubDate>Thu, 19 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep analyses show that enterprise AI should audit leakage, independently verify artifacts, route by workload, and measure failure-weighted cost; eight evidence-traceable options prioritize reversible pilots.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 18, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-18.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-18.html</guid>
-    <pubDate>Wed, 18 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers show that verification architecture, skill lifecycle assurance, deployment-stack qualification, and deterministic safety floors are emerging as the practical control plane for enterprise agents; eight evidence-traceable options prioritize reversible pilots.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 17, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-17.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-17.html</guid>
-    <pubDate>Tue, 17 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep analyses show that enterprise AI advantage increasingly depends on auditable scientific workflows, statistically resolved agent selection, and governed experience-driven cost control; eight evidence-traceable future options prioritize reversible experiments.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 16, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-16.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-16.html</guid>
-    <pubDate>Mon, 16 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers show that dependable agents require reproducible workflow environments, verified policy-aware execution, and cell-level regression analytics; eight evidence-traceable enterprise options prioritize isolated evaluation before production action.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 15, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-15.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-15.html</guid>
-    <pubDate>Sun, 15 Nov 2026 10:00:00 GMT</pubDate>
-    <description>One peer-reviewed deep analysis shows that answer-level sources and accuracy warnings can reduce erroneous acceptance and increase verification in low-risk tasks; seven traceable enterprise options prioritize provenance, measurable selective reliance, and evidence inspection.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 14, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-14.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-14.html</guid>
-    <pubDate>Sat, 14 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep analyses and two Watchlist papers show why enterprise AI should externalize authorization, value memory by downstream work saved, and treat evaluator validity as governed production infrastructure; nine traceable future options prioritize a consequence-aware control plane.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 13, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-13.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-13.html</guid>
-    <pubDate>Fri, 13 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep analyses and two Watchlist items show why reliable enterprise agents need authoritative effect receipts, commit-boundary checks, evidence-preserving context, and repeated adversarial validation; nine traceable enterprise options prioritize a consequence-aware control plane.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 12, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-12.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-12.html</guid>
-    <pubDate>Thu, 12 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep analyses and two Watchlist items examine auditable human–agent experimentation, activation-based topic monitoring, sparse long-context serving, interpretable time-series concepts, and multimodal forecasting; eight enterprise options prioritize separate evidence and control planes.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 11, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-11.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-11.html</guid>
-    <pubDate>Wed, 11 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep analyses and two Watchlist items examine machine-checked software assurance, chain-of-thought monitorability, model-weight backdoors, multimodal grounding, and silent context evidence loss; eight enterprise options prioritize independently checkable controls.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 10, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-10.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-10.html</guid>
-    <pubDate>Tue, 10 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep analyses and two Watchlist items examine training-data interaction risks, deep-research evaluator reliability, reference-free UI quality assurance, end-to-end electronics design, and adaptive-precision inference; eight enterprise options prioritize composition-aware assurance.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 9, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-09.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-09.html</guid>
-    <pubDate>Mon, 09 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep analyses and two Watchlist items examine verified serving optimization, project-level delivery, multi-agent welfare behavior, proof-driven development, and deterministic scientific tools; nine enterprise options prioritize continuity, authenticated authority, and independently verified effects.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 8, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-08.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-08.html</guid>
-    <pubDate>Sun, 08 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep analyses and two Watchlist items examine raw scientific evidence, provenance-tiered agent memory, task-level AI adoption, path-validated cyber research, and controlled robot-learning worlds; eight enterprise options prioritize evidence that survives model interpretation.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 7, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-07.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-07.html</guid>
-    <pubDate>Sat, 07 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers examine continuous benchmark validation, policy-decision ground truth, reproducible inference, multi-turn backdoors, and distribution-shift calibration; eight enterprise options prioritize a versioned evaluation evidence plane.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 6, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-06.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-06.html</guid>
-    <pubDate>Fri, 06 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers examine cumulative agent reliability, requirement-state provenance, verified serving optimization, task-adaptive code representations, and trace contracts; nine enterprise options prioritize independently checkable state and delivery.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 5, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-05.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-05.html</guid>
-    <pubDate>Thu, 05 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers examine execution-witnessed tool environments, precision-aware speculative serving, agent-built robot data, resource-aware tool scheduling, and correctness firewalls; eight enterprise options prioritize governed execution.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 4, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-04.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-04.html</guid>
-    <pubDate>Wed, 04 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers examine inter-agent influence, semantic context compaction, web-agent fraud, verifier strength, and pre-action skill screening; nine enterprise options prioritize governed authority, state, and effects.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 3, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-03.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-03.html</guid>
-    <pubDate>Tue, 03 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers examine harmful success, distributed-system diagnosis, enterprise requirement-to-delivery execution, evaluation input assurance, and continual harness regression; nine enterprise options prioritize effect-aware acceptance.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 2, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-02.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-02.html</guid>
-    <pubDate>Mon, 02 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers examine contribution-scoped multi-agent repair, evidence-derived access-control policy, premise-first test-time search, failure memory, and persona-stratified evaluation; nine enterprise options prioritize validated state.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — November 1, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-01.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-01.html</guid>
-    <pubDate>Sun, 01 Nov 2026 10:00:00 GMT</pubDate>
-    <description>One deep technical report examines privacy-safe synthetic enterprise evaluation estates, multi-axis quality gates, exact ground truth, transfer validity, and eight evidence-traceable enterprise AI enhancement options.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — October 31, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-31.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-31.html</guid>
-    <pubDate>Sat, 31 Oct 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers examine evidence-seeking outcome verification, prefix executability, dynamic-state certification, pre-disclosure signals, and collaborative experimental science.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — October 30, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-30.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-30.html</guid>
-    <pubDate>Fri, 30 Oct 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers examine replay-grounded outcomes, action authority and effects, selective information-gap repair, dynamic goal revision, and signed process evidence.</description>
-  </item>
-  <item>
-    <title>AI Research Intelligence Brief — October 29, 2026</title>
-    <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-29.html</link>
-    <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-29.html</guid>
-    <pubDate>Thu, 29 Oct 2026 10:00:00 GMT</pubDate>
-    <description>Three deep papers and two Watchlist papers examine attention trust gates, distributed decision evidence, conversational telemetry privacy, synthetic tool-use diversity, and curated agent learning.</description>
-  </item>
-</channel>
+  <channel>
+    <title>AI Research Intelligence</title>
+    <link>https://ygeszvain.github.io/ai-research-intelligence/</link>
+    <description>Evidence-grounded AI research intelligence briefs.</description>
+    <language>en-us</language>
+    <item>
+      <title>AI Research Intelligence Brief — December 8, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-08.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-08.html</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Two peer-reviewed studies and one deeply audited preprint show that controlled tool interfaces, repeated multimodal evaluation and strict preservation audits are actionable now; two Watchlist papers add memory-lineage and research-quality requirements, with ten traceable enterprise enhancements.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — December 7, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-07.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-07.html</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers show why model selection must preserve quality–support disagreement, structured medical data needs provenance and rights controls, and expert-rated feedback still requires outcome testing; two Watchlist papers add sociotechnical monitoring and agent-auditability signals, with ten traceable enterprise enhancements.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — December 6, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-06.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-06.html</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers examine live surgical AI reliability, multicenter pathology assistance, and cross-procedure surgical action recognition; two Watchlist papers add rationale and evidence-integrity controls, with nine traceable enterprise enhancements.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — December 5, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-05.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-05.html</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Two full-paper analyses examine affective geometry and constrained uncertainty-aware decisions; two Watchlist perspectives add workflow and youth-safety boundaries, with eight traceable enterprise enhancements.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — December 4, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-04.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-04.html</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Three full-paper analyses separate task gains from editor gains, test delayed-credit experiential memory, and validate selective agent-drift escalation; nine evidence-traceable enterprise enhancements prioritize reversible controls.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — December 3, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-03.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-03.html</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers find that multi-agent interface gains often fail fresh-task replication, LLM judge information sets can change the measured construct, and reward optimization can favor monitor evasion; eight evidence-traceable enterprise enhancements prioritize reversible controls.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — December 2, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-02.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-02.html</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers show why leaner agent harnesses require stronger assurance: lineage-aware evaluator recusal, environment-enforced safety, controlled evaluator evolution and noise-aware inference experiments; nine research-traceable enhancements prioritize reversible tests.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — December 1, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-01.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-01.html</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers show why enterprises need tested action boundaries: executed near-miss graders, trace-replay orchestration audits, value provenance and multimodal deviation controls; nine research-traceable enhancements prioritize reversible experiments.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 30, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-30.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-30.html</guid>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers and two Watchlist studies show why enterprises must evaluate models with their harnesses, verifiers, safety-severity metrics and serving economics; ten research-traceable enhancements prioritize reversible controls.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 29, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-29.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-29.html</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <description>One randomized study and two Watchlist papers show why AI capability, transfer, outcomes, and action authority require separate evidence gates; eight traceable enhancements prioritize reversible controls.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 28, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-28.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-28.html</guid>
+      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three full-paper analyses separate generative capability from validated function and distinguish AI cost from climate impact; eight research-traceable enhancements prioritize reversible evidence controls.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 27, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-27.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-27.html</guid>
+      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Two full-paper analyses show why enterprises should audit measurement quality and reward fidelity before scaling AI systems; eight research-traceable enhancements prioritize reversible experiments and shared evidence foundations.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 26, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-26.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-26.html</guid>
+      <pubDate>Thu, 26 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three full-paper analyses show why enterprises should audit routeability, attack-policy legitimacy and evidence verifiability before optimizing AI controls; eight research-traceable enhancements prioritize reversible experiments and shared foundations.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 25, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-25.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-25.html</guid>
+      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three full-paper analyses show why reliable enterprise AI evaluation needs complete execution evidence, matched fault injection, human-grounded judge audits and task-stratified configuration testing; eight traceable future options prioritize reversible controls.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 24, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-24.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-24.html</guid>
+      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three full-paper analyses show that reliable enterprise AI needs program-scoped behavioral verification, risk-budgeted abstention whose assumptions are monitored, and executable replay that separates analysis quality from long-horizon decision value; eight traceable future options prioritize reversible controls.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 23, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-23.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-23.html</guid>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Four peer-reviewed papers show that deployment-unit splits, enforceable surrogate scope, and signal-based abstention are higher-leverage enterprise controls than another model endpoint; eight traceable future options prioritize reversible evidence infrastructure.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 22, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-22.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-22.html</guid>
+      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three peer-reviewed analyses show that enterprise AI can learn from calibrated active optimization, anomaly-gated generative screening, and explicit semantic coverage mapping; eight traceable future options prioritize reversible evidence infrastructure.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 21, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-21.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-21.html</guid>
+      <pubDate>Sat, 21 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three peer-reviewed analyses show that enterprise AI should verify agent proposals through domain evidence, require equal-budget baseline parity, and separate exact explanations from predictive usefulness; eight traceable future options prioritize reversible controls.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 20, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-20.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-20.html</guid>
+      <pubDate>Fri, 20 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep analyses show that enterprise AI evaluation must test temporal cue integration, statistically qualify LLM annotators, verify executable artifacts, and treat judge interfaces as governed infrastructure; nine evidence-traceable options prioritize reversible controls.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 19, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-19.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-19.html</guid>
+      <pubDate>Thu, 19 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep analyses show that enterprise AI should audit leakage, independently verify artifacts, route by workload, and measure failure-weighted cost; eight evidence-traceable options prioritize reversible pilots.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 18, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-18.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-18.html</guid>
+      <pubDate>Wed, 18 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers show that verification architecture, skill lifecycle assurance, deployment-stack qualification, and deterministic safety floors are emerging as the practical control plane for enterprise agents; eight evidence-traceable options prioritize reversible pilots.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 17, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-17.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-17.html</guid>
+      <pubDate>Tue, 17 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep analyses show that enterprise AI advantage increasingly depends on auditable scientific workflows, statistically resolved agent selection, and governed experience-driven cost control; eight evidence-traceable future options prioritize reversible experiments.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 16, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-16.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-16.html</guid>
+      <pubDate>Mon, 16 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers and two Watchlist papers show that dependable agents require reproducible workflow environments, verified policy-aware execution, and cell-level regression analytics; eight evidence-traceable enterprise options prioritize isolated evaluation before production action.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 15, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-15.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-15.html</guid>
+      <pubDate>Sun, 15 Nov 2026 10:00:00 GMT</pubDate>
+      <description>One peer-reviewed deep analysis shows that answer-level sources and accuracy warnings can reduce erroneous acceptance and increase verification in low-risk tasks; seven traceable enterprise options prioritize provenance, measurable selective reliance, and evidence inspection.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 14, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-14.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-14.html</guid>
+      <pubDate>Sat, 14 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep analyses and two Watchlist papers show why enterprise AI should externalize authorization, value memory by downstream work saved, and treat evaluator validity as governed production infrastructure; nine traceable future options prioritize a consequence-aware control plane.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 13, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-13.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-13.html</guid>
+      <pubDate>Fri, 13 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep analyses and two Watchlist items show why reliable enterprise agents need authoritative effect receipts, commit-boundary checks, evidence-preserving context, and repeated adversarial validation; nine traceable enterprise options prioritize a consequence-aware control plane.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 12, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-12.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-12.html</guid>
+      <pubDate>Thu, 12 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep analyses and two Watchlist items examine auditable human–agent experimentation, activation-based topic monitoring, sparse long-context serving, interpretable time-series concepts, and multimodal forecasting; eight enterprise options prioritize separate evidence and control planes.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 11, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-11.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-11.html</guid>
+      <pubDate>Wed, 11 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep analyses and two Watchlist items examine machine-checked software assurance, chain-of-thought monitorability, model-weight backdoors, multimodal grounding, and silent context evidence loss; eight enterprise options prioritize independently checkable controls.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 10, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-10.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-10.html</guid>
+      <pubDate>Tue, 10 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep analyses and two Watchlist items examine training-data interaction risks, deep-research evaluator reliability, reference-free UI quality assurance, end-to-end electronics design, and adaptive-precision inference; eight enterprise options prioritize composition-aware assurance.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 9, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-09.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-09.html</guid>
+      <pubDate>Mon, 09 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep analyses and two Watchlist items examine verified serving optimization, project-level delivery, multi-agent welfare behavior, proof-driven development, and deterministic scientific tools; nine enterprise options prioritize continuity, authenticated authority, and independently verified effects.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 8, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-08.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-08.html</guid>
+      <pubDate>Sun, 08 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep analyses and two Watchlist items examine raw scientific evidence, provenance-tiered agent memory, task-level AI adoption, path-validated cyber research, and controlled robot-learning worlds; eight enterprise options prioritize evidence that survives model interpretation.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 7, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-07.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-07.html</guid>
+      <pubDate>Sat, 07 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers and two Watchlist papers examine continuous benchmark validation, policy-decision ground truth, reproducible inference, multi-turn backdoors, and distribution-shift calibration; eight enterprise options prioritize a versioned evaluation evidence plane.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 6, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-06.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-06.html</guid>
+      <pubDate>Fri, 06 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers and two Watchlist papers examine cumulative agent reliability, requirement-state provenance, verified serving optimization, task-adaptive code representations, and trace contracts; nine enterprise options prioritize independently checkable state and delivery.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 5, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-05.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-05.html</guid>
+      <pubDate>Thu, 05 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers and two Watchlist papers examine execution-witnessed tool environments, precision-aware speculative serving, agent-built robot data, resource-aware tool scheduling, and correctness firewalls; eight enterprise options prioritize governed execution.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 4, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-04.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-04.html</guid>
+      <pubDate>Wed, 04 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers and two Watchlist papers examine inter-agent influence, semantic context compaction, web-agent fraud, verifier strength, and pre-action skill screening; nine enterprise options prioritize governed authority, state, and effects.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 3, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-03.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-03.html</guid>
+      <pubDate>Tue, 03 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers and two Watchlist papers examine harmful success, distributed-system diagnosis, enterprise requirement-to-delivery execution, evaluation input assurance, and continual harness regression; nine enterprise options prioritize effect-aware acceptance.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 2, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-02.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-02.html</guid>
+      <pubDate>Mon, 02 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers and two Watchlist papers examine contribution-scoped multi-agent repair, evidence-derived access-control policy, premise-first test-time search, failure memory, and persona-stratified evaluation; nine enterprise options prioritize validated state.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — November 1, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-01.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-01.html</guid>
+      <pubDate>Sun, 01 Nov 2026 10:00:00 GMT</pubDate>
+      <description>One deep technical report examines privacy-safe synthetic enterprise evaluation estates, multi-axis quality gates, exact ground truth, transfer validity, and eight evidence-traceable enterprise AI enhancement options.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — October 31, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-31.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-31.html</guid>
+      <pubDate>Sat, 31 Oct 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers and two Watchlist papers examine evidence-seeking outcome verification, prefix executability, dynamic-state certification, pre-disclosure signals, and collaborative experimental science.</description>
+    </item>
+    <item>
+      <title>AI Research Intelligence Brief — October 30, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-30.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-30.html</guid>
+      <pubDate>Fri, 30 Oct 2026 10:00:00 GMT</pubDate>
+      <description>Three deep papers and two Watchlist papers examine replay-grounded outcomes, action authority and effects, selective information-gap repair, dynamic goal revision, and signed process evidence.</description>
+    </item>
+  </channel>
 </rss>
