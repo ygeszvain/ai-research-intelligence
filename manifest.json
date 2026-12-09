@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-08T10:00:00Z",
-    "report_count": 121,
-    "latest_report": "2026-12-08",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-08.html"
+    "generated_at_utc": "2026-12-09T10:00:00Z",
+    "report_count": 122,
+    "latest_report": "2026-12-09",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-09.html"
   },
   "reports": [
+    {
+      "date": "2026-12-09",
+      "date_display": "December 9, 2026",
+      "title": "AI Research Intelligence Brief — December 9, 2026",
+      "excerpt": "Three papers show that reliable enterprise AI depends on event-level evidence, hidden-input verification and mutation-aware multi-agent telemetry; a fourth benchmark keeps end-to-end AI science on the Watchlist. Nine traceable enhancements prioritize reversible controls over autonomous deployment.",
+      "topics": [
+        "Agentic AI",
+        "Evaluation & Observability",
+        "MLOps & Platform",
+        "AI Security",
+        "Data & Knowledge Infrastructure",
+        "Human-AI Workflow"
+      ],
+      "path": "reports/2026-12-09.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-09.html",
+      "size_bytes": 87604,
+      "sha256": "52ccb730d30fb973a2f418e76e57dae35f5e7d975fa5971e99868fc6760894b9",
+      "deep_papers": 3,
+      "watchlist_papers": 1
+    },
     {
       "date": "2026-12-08",
       "date_display": "December 8, 2026",
