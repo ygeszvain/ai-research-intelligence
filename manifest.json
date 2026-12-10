@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-09T10:00:00Z",
-    "report_count": 122,
-    "latest_report": "2026-12-09",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-09.html"
+    "generated_at_utc": "2026-12-10T10:00:00Z",
+    "report_count": 123,
+    "latest_report": "2026-12-10",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-10.html"
   },
   "reports": [
+    {
+      "date": "2026-12-10",
+      "date_display": "December 10, 2026",
+      "title": "AI Research Intelligence Brief — December 10, 2026",
+      "excerpt": "Three same-window papers expose a common enterprise-agent weakness: models can use tools yet still fail to coordinate with people, follow procedures, or keep speech aligned with concurrent actions. Two Watchlist papers add cost-aware harness evolution and context-level authorization enforcement. Nine traceable enhancements emphasize reversible controls over broad autonomy.",
+      "topics": [
+        "Agentic AI",
+        "Human-AI Workflow",
+        "Evaluation & Observability",
+        "Safety & Governance",
+        "Multimodal",
+        "AI Software Engineering"
+      ],
+      "path": "reports/2026-12-10.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-10.html",
+      "size_bytes": 84300,
+      "sha256": "ffd792115daa195f04d75a3189f7a0c718c37ddc567bfe7720aa458ce5b9c5c8",
+      "deep_papers": 3,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-09",
       "date_display": "December 9, 2026",

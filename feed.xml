@@ -6,6 +6,13 @@
     <description>Evidence-grounded AI research intelligence briefs.</description>
     <language>en-us</language>
     <item>
+      <title>AI Research Intelligence Brief — December 10, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-10.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Three same-window papers expose a common enterprise-agent weakness: models can use tools yet still fail to coordinate with people, follow procedures, or keep speech aligned with concurrent actions. Two Watchlist papers add cost-aware harness evolution and context-level authorization enforcement. Nine traceable enhancements emphasize reversible controls over broad autonomy.</description>
+    </item>
+    <item>
       <title>AI Research Intelligence Brief — December 9, 2026</title>
       <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-09.html</link>
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-09.html</guid>
@@ -277,13 +284,6 @@
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-01.html</guid>
       <pubDate>Sun, 01 Nov 2026 10:00:00 GMT</pubDate>
       <description>One deep technical report examines privacy-safe synthetic enterprise evaluation estates, multi-axis quality gates, exact ground truth, transfer validity, and eight evidence-traceable enterprise AI enhancement options.</description>
-    </item>
-    <item>
-      <title>AI Research Intelligence Brief — October 31, 2026</title>
-      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-31.html</link>
-      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-10-31.html</guid>
-      <pubDate>Sat, 31 Oct 2026 10:00:00 GMT</pubDate>
-      <description>Three deep papers and two Watchlist papers examine evidence-seeking outcome verification, prefix executability, dynamic-state certification, pre-disclosure signals, and collaborative experimental science.</description>
     </item>
   </channel>
 </rss>
