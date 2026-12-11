@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-10T10:00:00Z",
-    "report_count": 123,
-    "latest_report": "2026-12-10",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-10.html"
+    "generated_at_utc": "2026-12-11T10:00:00Z",
+    "report_count": 124,
+    "latest_report": "2026-12-11",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-11.html"
   },
   "reports": [
+    {
+      "date": "2026-12-11",
+      "date_display": "December 11, 2026",
+      "title": "AI Research Intelligence Brief — December 11, 2026",
+      "excerpt": "A peer-reviewed crossover study shows that human and AI performance can improve in both directions; two rigorous preprints show why tool authorization and statistical inference must move below model prose into enforceable runtime contracts. Nine traceable future options prioritize clean-state authorization, bidirectional review and hypothesis accounting.",
+      "topics": [
+        "Human-AI Workflow",
+        "AI Security",
+        "Data & Knowledge Infrastructure",
+        "MLOps & Platform",
+        "Memory & Context",
+        "Evaluation & Observability"
+      ],
+      "path": "reports/2026-12-11.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-11.html",
+      "size_bytes": 93022,
+      "sha256": "827708e2807dbc1ea49912e4423e01b16aa7a071e6718a50dd9358101e8dcaf0",
+      "deep_papers": 3,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-10",
       "date_display": "December 10, 2026",
