@@ -6,6 +6,13 @@
     <description>Evidence-grounded AI research intelligence briefs.</description>
     <language>en-us</language>
     <item>
+      <title>AI Research Intelligence Brief — December 12, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-12.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-12.html</guid>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Three verified research signals change near-term enterprise AI priorities: evaluation conclusions can flip under reasonable design choices; a complete in-context tool list fixes false denial but not fabrication; and executable acceptance checks—not protocol branding—drive false-commit prevention.</description>
+    </item>
+    <item>
       <title>AI Research Intelligence Brief — December 11, 2026</title>
       <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-11.html</link>
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-11.html</guid>
@@ -277,13 +284,6 @@
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-03.html</guid>
       <pubDate>Tue, 03 Nov 2026 10:00:00 GMT</pubDate>
       <description>Three deep papers and two Watchlist papers examine harmful success, distributed-system diagnosis, enterprise requirement-to-delivery execution, evaluation input assurance, and continual harness regression; nine enterprise options prioritize effect-aware acceptance.</description>
-    </item>
-    <item>
-      <title>AI Research Intelligence Brief — November 2, 2026</title>
-      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-02.html</link>
-      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-02.html</guid>
-      <pubDate>Mon, 02 Nov 2026 10:00:00 GMT</pubDate>
-      <description>Three deep papers and two Watchlist papers examine contribution-scoped multi-agent repair, evidence-derived access-control policy, premise-first test-time search, failure memory, and persona-stratified evaluation; nine enterprise options prioritize validated state.</description>
     </item>
   </channel>
 </rss>
