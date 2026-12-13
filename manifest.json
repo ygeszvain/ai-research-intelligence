@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-12T10:00:00Z",
-    "report_count": 125,
-    "latest_report": "2026-12-12",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-12.html"
+    "generated_at_utc": "2026-12-13T10:00:00Z",
+    "report_count": 126,
+    "latest_report": "2026-12-13",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-13.html"
   },
   "reports": [
+    {
+      "date": "2026-12-13",
+      "date_display": "December 13, 2026",
+      "title": "AI Research Intelligence Brief — December 13, 2026",
+      "excerpt": "Two peer-reviewed studies expose control points that benchmark averages miss: multimodal outputs can follow authoritative text over unchanged images, while anomaly-detection rankings and safety change with thresholds, scanners, lesion size, and population strata.",
+      "topics": [
+        "Multimodal",
+        "Evaluation & Observability",
+        "Safety & Governance",
+        "MLOps & Platform",
+        "Data & Knowledge Infrastructure",
+        "Human-AI Workflow"
+      ],
+      "path": "reports/2026-12-13.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-13.html",
+      "size_bytes": 104357,
+      "sha256": "9ffcf9367aeea51b023f80f569e7c8ed6499e7aa103c537e519ee9f028075b8b",
+      "deep_papers": 2,
+      "watchlist_papers": 1
+    },
     {
       "date": "2026-12-12",
       "date_display": "December 12, 2026",

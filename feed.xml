@@ -6,6 +6,13 @@
     <description>Evidence-grounded AI research intelligence briefs.</description>
     <language>en-us</language>
     <item>
+      <title>AI Research Intelligence Brief — December 13, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-13.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-13.html</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Two peer-reviewed studies expose control points that benchmark averages miss: multimodal outputs can follow authoritative text over unchanged images, while anomaly-detection rankings and safety change with thresholds, scanners, lesion size, and population strata.</description>
+    </item>
+    <item>
       <title>AI Research Intelligence Brief — December 12, 2026</title>
       <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-12.html</link>
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-12.html</guid>
@@ -277,13 +284,6 @@
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-04.html</guid>
       <pubDate>Wed, 04 Nov 2026 10:00:00 GMT</pubDate>
       <description>Three deep papers and two Watchlist papers examine inter-agent influence, semantic context compaction, web-agent fraud, verifier strength, and pre-action skill screening; nine enterprise options prioritize governed authority, state, and effects.</description>
-    </item>
-    <item>
-      <title>AI Research Intelligence Brief — November 3, 2026</title>
-      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-03.html</link>
-      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-03.html</guid>
-      <pubDate>Tue, 03 Nov 2026 10:00:00 GMT</pubDate>
-      <description>Three deep papers and two Watchlist papers examine harmful success, distributed-system diagnosis, enterprise requirement-to-delivery execution, evaluation input assurance, and continual harness regression; nine enterprise options prioritize effect-aware acceptance.</description>
     </item>
   </channel>
 </rss>
