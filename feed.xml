@@ -6,6 +6,13 @@
     <description>Evidence-grounded AI research intelligence briefs.</description>
     <language>en-us</language>
     <item>
+      <title>AI Research Intelligence Brief — December 14, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-14.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-14.html</guid>
+      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Two peer-reviewed papers support immediate work on evaluation integrity, evidence-state modeling, and stratified human–AI testing; one multimodal training study remains Watchlist-only because its adjusted primary associations were null.</description>
+    </item>
+    <item>
       <title>AI Research Intelligence Brief — December 13, 2026</title>
       <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-13.html</link>
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-13.html</guid>
@@ -277,13 +284,6 @@
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-05.html</guid>
       <pubDate>Thu, 05 Nov 2026 10:00:00 GMT</pubDate>
       <description>Three deep papers and two Watchlist papers examine execution-witnessed tool environments, precision-aware speculative serving, agent-built robot data, resource-aware tool scheduling, and correctness firewalls; eight enterprise options prioritize governed execution.</description>
-    </item>
-    <item>
-      <title>AI Research Intelligence Brief — November 4, 2026</title>
-      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-04.html</link>
-      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-04.html</guid>
-      <pubDate>Wed, 04 Nov 2026 10:00:00 GMT</pubDate>
-      <description>Three deep papers and two Watchlist papers examine inter-agent influence, semantic context compaction, web-agent fraud, verifier strength, and pre-action skill screening; nine enterprise options prioritize governed authority, state, and effects.</description>
     </item>
   </channel>
 </rss>
