@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-14T10:00:00Z",
-    "report_count": 127,
-    "latest_report": "2026-12-14",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-14.html"
+    "generated_at_utc": "2026-12-15T10:00:00Z",
+    "report_count": 128,
+    "latest_report": "2026-12-15",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-15.html"
   },
   "reports": [
+    {
+      "date": "2026-12-15",
+      "date_display": "December 15, 2026",
+      "title": "AI Research Intelligence Brief — December 15, 2026",
+      "excerpt": "Three production-scale papers point to the same enterprise control plane: lifecycle evaluation, blast-radius policy, model-specific readiness, and reversible tool-state virtualization. An open evidence-attribution system remains Watchlist-only pending broader and human-outcome validation.",
+      "topics": [
+        "Agentic AI",
+        "Evaluation & Observability",
+        "AI Software Engineering",
+        "MLOps & Platform",
+        "Safety & Governance",
+        "RAG & Knowledge"
+      ],
+      "path": "reports/2026-12-15.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-15.html",
+      "size_bytes": 110616,
+      "sha256": "ce9979ba2a49f768965e34e488bda45c4e1197ecc2552660242096dea7af75c1",
+      "deep_papers": 3,
+      "watchlist_papers": 1
+    },
     {
       "date": "2026-12-14",
       "date_display": "December 14, 2026",

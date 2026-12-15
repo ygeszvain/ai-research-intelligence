@@ -6,6 +6,13 @@
     <description>Evidence-grounded AI research intelligence briefs.</description>
     <language>en-us</language>
     <item>
+      <title>AI Research Intelligence Brief — December 15, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-15.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Three production-scale papers point to the same enterprise control plane: lifecycle evaluation, blast-radius policy, model-specific readiness, and reversible tool-state virtualization. An open evidence-attribution system remains Watchlist-only pending broader and human-outcome validation.</description>
+    </item>
+    <item>
       <title>AI Research Intelligence Brief — December 14, 2026</title>
       <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-14.html</link>
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-14.html</guid>
@@ -277,13 +284,6 @@
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-06.html</guid>
       <pubDate>Fri, 06 Nov 2026 10:00:00 GMT</pubDate>
       <description>Three deep papers and two Watchlist papers examine cumulative agent reliability, requirement-state provenance, verified serving optimization, task-adaptive code representations, and trace contracts; nine enterprise options prioritize independently checkable state and delivery.</description>
-    </item>
-    <item>
-      <title>AI Research Intelligence Brief — November 5, 2026</title>
-      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-05.html</link>
-      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-05.html</guid>
-      <pubDate>Thu, 05 Nov 2026 10:00:00 GMT</pubDate>
-      <description>Three deep papers and two Watchlist papers examine execution-witnessed tool environments, precision-aware speculative serving, agent-built robot data, resource-aware tool scheduling, and correctness firewalls; eight enterprise options prioritize governed execution.</description>
     </item>
   </channel>
 </rss>
