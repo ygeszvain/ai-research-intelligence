@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-15T10:00:00Z",
-    "report_count": 128,
-    "latest_report": "2026-12-15",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-15.html"
+    "generated_at_utc": "2026-12-16T10:00:00Z",
+    "report_count": 129,
+    "latest_report": "2026-12-16",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-16.html"
   },
   "reports": [
+    {
+      "date": "2026-12-16",
+      "date_display": "December 16, 2026",
+      "title": "AI Research Intelligence Brief — December 16, 2026",
+      "excerpt": "Four verified papers converge on a safer enterprise-AI pattern: statistically gate agent changes, test security and utility together, audit information loss at handoffs, and turn manuals into provenance-linked workflow graphs before building simulations.",
+      "topics": [
+        "Agentic AI",
+        "Evaluation & Observability",
+        "AI Security",
+        "Data & Knowledge Infrastructure",
+        "Safety & Governance",
+        "MLOps & Platform"
+      ],
+      "path": "reports/2026-12-16.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-16.html",
+      "size_bytes": 116847,
+      "sha256": "03d079d158f10a8ee2984f12008457df44b8a86d48d481897488655aac0a7d4e",
+      "deep_papers": 3,
+      "watchlist_papers": 1
+    },
     {
       "date": "2026-12-15",
       "date_display": "December 15, 2026",

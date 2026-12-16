@@ -6,6 +6,13 @@
     <description>Evidence-grounded AI research intelligence briefs.</description>
     <language>en-us</language>
     <item>
+      <title>AI Research Intelligence Brief — December 16, 2026</title>
+      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-16.html</link>
+      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-16.html</guid>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Four verified papers converge on a safer enterprise-AI pattern: statistically gate agent changes, test security and utility together, audit information loss at handoffs, and turn manuals into provenance-linked workflow graphs before building simulations.</description>
+    </item>
+    <item>
       <title>AI Research Intelligence Brief — December 15, 2026</title>
       <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-15.html</link>
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-15.html</guid>
@@ -277,13 +284,6 @@
       <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-07.html</guid>
       <pubDate>Sat, 07 Nov 2026 10:00:00 GMT</pubDate>
       <description>Three deep papers and two Watchlist papers examine continuous benchmark validation, policy-decision ground truth, reproducible inference, multi-turn backdoors, and distribution-shift calibration; eight enterprise options prioritize a versioned evaluation evidence plane.</description>
-    </item>
-    <item>
-      <title>AI Research Intelligence Brief — November 6, 2026</title>
-      <link>https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-06.html</link>
-      <guid isPermaLink="true">https://ygeszvain.github.io/ai-research-intelligence/reports/2026-11-06.html</guid>
-      <pubDate>Fri, 06 Nov 2026 10:00:00 GMT</pubDate>
-      <description>Three deep papers and two Watchlist papers examine cumulative agent reliability, requirement-state provenance, verified serving optimization, task-adaptive code representations, and trace contracts; nine enterprise options prioritize independently checkable state and delivery.</description>
     </item>
   </channel>
 </rss>
