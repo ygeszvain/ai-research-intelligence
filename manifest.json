@@ -3,12 +3,33 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-16T10:00:00Z",
-    "report_count": 129,
-    "latest_report": "2026-12-16",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-16.html"
+    "generated_at_utc": "2026-12-17T10:00:00Z",
+    "report_count": 130,
+    "latest_report": "2026-12-17",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-17.html"
   },
   "reports": [
+    {
+      "date": "2026-12-17",
+      "date_display": "December 17, 2026",
+      "title": "AI Research Intelligence Brief — December 17, 2026",
+      "excerpt": "Two peer-reviewed studies support governed agent-skill memory and retrieval-backed adaptation; a methodological Perspective strengthens evaluation design. Eight traceable enhancements prioritize reversible controls over open-ended autonomy.",
+      "topics": [
+        "Agentic AI",
+        "Memory & Context",
+        "Evaluation & Observability",
+        "Safety & Governance",
+        "AI Security",
+        "Model & Inference",
+        "MLOps & Platform"
+      ],
+      "path": "reports/2026-12-17.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-17.html",
+      "size_bytes": 51853,
+      "sha256": "9ea07faf2c6a679af3c77250a16a3d331b8a1b50888a9fedf01a6ef45ac877d5",
+      "deep_papers": 2,
+      "watchlist_papers": 1
+    },
     {
       "date": "2026-12-16",
       "date_display": "December 16, 2026",
