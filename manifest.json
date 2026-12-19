@@ -3,12 +3,35 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-18T10:00:00Z",
-    "report_count": 131,
-    "latest_report": "2026-12-18",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-18.html"
+    "generated_at_utc": "2026-12-19T10:15:00Z",
+    "report_count": 132,
+    "latest_report": "2026-12-19",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-19.html"
   },
   "reports": [
+    {
+      "date": "2026-12-19",
+      "date_display": "December 19, 2026",
+      "title": "AI Research Intelligence Brief — December 19, 2026",
+      "excerpt": "Three deep papers support randomized agent evaluation, evidence-governed memory, and structured multi-telemetry diagnostics; two Watchlist papers expose stale-memory and LLM-judge validity risks. Eight traceable enterprise options prioritize reversible controls.",
+      "topics": [
+        "Agentic AI",
+        "Memory & Context",
+        "Evaluation & Observability",
+        "Safety & Governance",
+        "AI Security",
+        "MLOps & Platform",
+        "Data & Knowledge Infrastructure",
+        "Reasoning & Planning",
+        "Model & Inference"
+      ],
+      "path": "reports/2026-12-19.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-19.html",
+      "size_bytes": 67181,
+      "sha256": "0558797155091e5acc724189198d7eb7d8884a1382601a22ade704918f40a1df",
+      "deep_papers": 3,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-18",
       "date_display": "December 18, 2026",
