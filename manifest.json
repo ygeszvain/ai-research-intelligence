@@ -3,12 +3,33 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-19T10:15:00Z",
-    "report_count": 132,
-    "latest_report": "2026-12-19",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-19.html"
+    "generated_at_utc": "2026-12-20T10:00:00Z",
+    "report_count": 133,
+    "latest_report": "2026-12-20",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-20.html"
   },
   "reports": [
+    {
+      "date": "2026-12-20",
+      "date_display": "December 20, 2026",
+      "title": "AI Research Intelligence Brief — December 20, 2026",
+      "excerpt": "Three peer-reviewed studies show why enterprise AI needs deployment-unit validation, leakage audits, calibrated abstention, and exposure-aware governance; one conceptual paper remains Watchlist-only. Eight traceable future options prioritize reversible evidence controls.",
+      "topics": [
+        "Evaluation & Observability",
+        "Data & Knowledge Infrastructure",
+        "Human-AI Workflow",
+        "Safety & Governance",
+        "AI Security",
+        "MLOps & Platform",
+        "Model & Inference"
+      ],
+      "path": "reports/2026-12-20.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-20.html",
+      "size_bytes": 62314,
+      "sha256": "7fd0e523837a447bbde9b68a3d13a9900f19bfa2e1bb38eeef33d18899813759",
+      "deep_papers": 3,
+      "watchlist_papers": 1
+    },
     {
       "date": "2026-12-19",
       "date_display": "December 19, 2026",
