@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-23T10:00:00Z",
-    "report_count": 136,
-    "latest_report": "2026-12-23",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-23.html"
+    "generated_at_utc": "2026-12-24T10:00:00Z",
+    "report_count": 137,
+    "latest_report": "2026-12-24",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-24.html"
   },
   "reports": [
+    {
+      "date": "2026-12-24",
+      "date_display": "December 24, 2026",
+      "title": "AI Research Intelligence Brief — December 24, 2026",
+      "excerpt": "Stable aggregate accuracy concealed case-level variation in repeated QA. This edition examines human–AI complementarity, traceable orchestration, and seven enterprise options with reversible validation gates.",
+      "topics": [
+        "Agentic AI",
+        "Model & Inference",
+        "Evaluation & Observability",
+        "Human-AI Workflow",
+        "RAG & Knowledge",
+        "MLOps & Platform"
+      ],
+      "path": "reports/2026-12-24.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-24.html",
+      "size_bytes": 54834,
+      "sha256": "1fbcbde847402882aa58de29ea5fb26a9f371b1143713ea61c05a0692954b480",
+      "deep_papers": 3,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-23",
       "date_display": "December 23, 2026",
