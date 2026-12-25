@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-24T10:00:00Z",
-    "report_count": 137,
-    "latest_report": "2026-12-24",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-24.html"
+    "generated_at_utc": "2026-12-25T10:00:00Z",
+    "report_count": 138,
+    "latest_report": "2026-12-25",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-25.html"
   },
   "reports": [
+    {
+      "date": "2026-12-25",
+      "date_display": "December 25, 2026",
+      "title": "AI Research Intelligence Brief — December 25, 2026",
+      "excerpt": "Grounded extraction, CADFlow and NumericBridge reveal specific faults hidden by adjacent metrics. Seven enterprise experiments prioritize source evidence, functional acceptance and runtime parity.",
+      "topics": [
+        "Multimodal",
+        "Evaluation & Observability",
+        "Data & Knowledge Infrastructure",
+        "RAG & Knowledge",
+        "Model & Inference",
+        "MLOps & Platform"
+      ],
+      "path": "reports/2026-12-25.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-25.html",
+      "size_bytes": 55003,
+      "sha256": "7acddf1a3a173a70272a0b424bdf5079abef552c61c3cd3ef042d3c4224fb282",
+      "deep_papers": 3,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-24",
       "date_display": "December 24, 2026",
