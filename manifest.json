@@ -3,12 +3,33 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-25T10:00:00Z",
-    "report_count": 138,
-    "latest_report": "2026-12-25",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-25.html"
+    "generated_at_utc": "2026-12-26T10:00:00Z",
+    "report_count": 139,
+    "latest_report": "2026-12-26",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-26.html"
   },
   "reports": [
+    {
+      "date": "2026-12-26",
+      "date_display": "December 26, 2026",
+      "title": "AI Research Intelligence Brief — December 26, 2026",
+      "excerpt": "A holiday lookback covers dual-index retrieval, tenant vocabulary and synthetic memory-deletion audits. Seven enterprise experiments prioritize verified deletion, evidence quality and reversible routing.",
+      "topics": [
+        "RAG & Knowledge",
+        "Evaluation & Observability",
+        "Data & Knowledge Infrastructure",
+        "Memory & Context",
+        "Safety & Governance",
+        "Model & Inference",
+        "MLOps & Platform"
+      ],
+      "path": "reports/2026-12-26.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-26.html",
+      "size_bytes": 54030,
+      "sha256": "329ef5699747724ad17385d5e288a2a46d2e671d437feca97c6ee5688bde37fa",
+      "deep_papers": 3,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-25",
       "date_display": "December 25, 2026",
