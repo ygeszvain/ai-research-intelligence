@@ -3,12 +3,33 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-26T10:00:00Z",
-    "report_count": 139,
-    "latest_report": "2026-12-26",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-26.html"
+    "generated_at_utc": "2026-12-27T10:00:00Z",
+    "report_count": 140,
+    "latest_report": "2026-12-27",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-27.html"
   },
   "reports": [
+    {
+      "date": "2026-12-27",
+      "date_display": "December 27, 2026",
+      "title": "AI Research Intelligence Brief — December 27, 2026",
+      "excerpt": "New research on evidence extraction and workflow integration. Six enterprise options prioritize independent claim audits, correction replay and measured work outcomes.",
+      "topics": [
+        "RAG & Knowledge",
+        "Evaluation & Observability",
+        "Data & Knowledge Infrastructure",
+        "Memory & Context",
+        "Safety & Governance",
+        "Model & Inference",
+        "MLOps & Platform"
+      ],
+      "path": "reports/2026-12-27.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-27.html",
+      "size_bytes": 51455,
+      "sha256": "99f96a0d01a9f9107869cec6e3c4e408a260aafafbd6b9c55460f2dcd3353862",
+      "deep_papers": 2,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-26",
       "date_display": "December 26, 2026",
