@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-27T10:00:00Z",
-    "report_count": 140,
-    "latest_report": "2026-12-27",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-27.html"
+    "generated_at_utc": "2026-12-28T10:00:00Z",
+    "report_count": 141,
+    "latest_report": "2026-12-28",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-28.html"
   },
   "reports": [
+    {
+      "date": "2026-12-28",
+      "date_display": "December 28, 2026",
+      "title": "AI Research Intelligence Brief — December 28, 2026",
+      "excerpt": "Three studies on destination receipts, compact rerankers and missing child-action outcomes. Seven enterprise options with reversible tests and stop conditions.",
+      "topics": [
+        "Agentic AI",
+        "RAG & Knowledge",
+        "Evaluation & Observability",
+        "Safety & Governance",
+        "MLOps & Platform",
+        "AI Software Engineering"
+      ],
+      "path": "reports/2026-12-28.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-28.html",
+      "size_bytes": 51597,
+      "sha256": "6cf51633fff7cbf8d65f2fe6412701cfec3922dd13e1006271d9b8cd2b34ed7f",
+      "deep_papers": 3,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-27",
       "date_display": "December 27, 2026",
