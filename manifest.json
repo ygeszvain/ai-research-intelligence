@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-28T10:00:00Z",
-    "report_count": 141,
-    "latest_report": "2026-12-28",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-28.html"
+    "generated_at_utc": "2026-12-29T10:00:00Z",
+    "report_count": 142,
+    "latest_report": "2026-12-29",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-29.html"
   },
   "reports": [
+    {
+      "date": "2026-12-29",
+      "date_display": "December 29, 2026",
+      "title": "AI Research Intelligence Brief — December 29, 2026",
+      "excerpt": "Three studies on evidence retention, generated test validity and corpus drift. Seven scored enterprise options with reversible experiments and stop conditions.",
+      "topics": [
+        "Agentic AI",
+        "RAG & Knowledge",
+        "Evaluation & Observability",
+        "Safety & Governance",
+        "MLOps & Platform",
+        "AI Software Engineering"
+      ],
+      "path": "reports/2026-12-29.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-29.html",
+      "size_bytes": 49875,
+      "sha256": "3cd9c1643dd0653ad3d23a0e7178100d4b70891e9f4386a42846cc569dc53eba",
+      "deep_papers": 3,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-28",
       "date_display": "December 28, 2026",
