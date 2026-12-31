@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-30T10:00:00Z",
-    "report_count": 143,
-    "latest_report": "2026-12-30",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-30.html"
+    "generated_at_utc": "2026-12-31T10:00:00Z",
+    "report_count": 144,
+    "latest_report": "2026-12-31",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-31.html"
   },
   "reports": [
+    {
+      "date": "2026-12-31",
+      "date_display": "December 31, 2026",
+      "title": "AI Research Intelligence Brief — December 31, 2026",
+      "excerpt": "Three deep reviews on approval evidence, pre-execution checks and deadline-aware retrieval. Seven scored enterprise options and reversible tests.",
+      "topics": [
+        "Agentic AI",
+        "Model & Inference",
+        "Evaluation & Observability",
+        "Safety & Governance",
+        "MLOps & Platform",
+        "AI Software Engineering"
+      ],
+      "path": "reports/2026-12-31.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-31.html",
+      "size_bytes": 48861,
+      "sha256": "faa5c49f6f8e93eacd115ae02277c678a43d0b188dd20dad92d9a5c93bef8aae",
+      "deep_papers": 3,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-30",
       "date_display": "December 30, 2026",
