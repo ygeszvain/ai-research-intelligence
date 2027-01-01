@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2026-12-31T10:00:00Z",
-    "report_count": 144,
-    "latest_report": "2026-12-31",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2026-12-31.html"
+    "generated_at_utc": "2027-01-01T10:00:00Z",
+    "report_count": 145,
+    "latest_report": "2027-01-01",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2027-01-01.html"
   },
   "reports": [
+    {
+      "date": "2027-01-01",
+      "date_display": "January 1, 2027",
+      "title": "AI Research Intelligence Brief — January 1, 2027",
+      "excerpt": "Three deep reviews on grader reliability, memory stability and pause-aware serving. Seven scored enterprise options with reversible tests.",
+      "topics": [
+        "Agentic AI",
+        "Model & Inference",
+        "Evaluation & Observability",
+        "Safety & Governance",
+        "MLOps & Platform",
+        "AI Software Engineering"
+      ],
+      "path": "reports/2027-01-01.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2027-01-01.html",
+      "size_bytes": 50401,
+      "sha256": "9788002c0e1368a996581b67bab0dc9a2bdfd9c70343653fb32205e12500df45",
+      "deep_papers": 3,
+      "watchlist_papers": 2
+    },
     {
       "date": "2026-12-31",
       "date_display": "December 31, 2026",
