@@ -3,12 +3,32 @@
     "title": "AI Research Intelligence",
     "url": "https://ygeszvain.github.io/ai-research-intelligence",
     "description": "Evidence-grounded daily AI and machine-learning research intelligence.",
-    "generated_at_utc": "2027-01-01T10:00:00Z",
-    "report_count": 145,
-    "latest_report": "2027-01-01",
-    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2027-01-01.html"
+    "generated_at_utc": "2027-01-02T10:00:00Z",
+    "report_count": 146,
+    "latest_report": "2027-01-02",
+    "latest_report_url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2027-01-02.html"
   },
   "reports": [
+    {
+      "date": "2027-01-02",
+      "date_display": "January 2, 2027",
+      "title": "AI Research Intelligence Brief — January 2, 2027",
+      "excerpt": "Three deep reviews on release gates by request type, study-level evidence attribution and coding-agent recovery. Seven scored options with reversible tests.",
+      "topics": [
+        "Agentic AI",
+        "Model & Inference",
+        "Evaluation & Observability",
+        "Safety & Governance",
+        "MLOps & Platform",
+        "AI Software Engineering"
+      ],
+      "path": "reports/2027-01-02.html",
+      "url": "https://ygeszvain.github.io/ai-research-intelligence/reports/2027-01-02.html",
+      "size_bytes": 49572,
+      "sha256": "1ed43a3219961c0bb35d2b30f7cd07a79fb67766fb5ec41d61f24b9377335efe",
+      "deep_papers": 3,
+      "watchlist_papers": 1
+    },
     {
       "date": "2027-01-01",
       "date_display": "January 1, 2027",
